@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="nl-NL" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Everything comes from this site's own files: no scripts, styles, fonts or pictures from anyone else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="ttlSitePage">Crypten Notes: notities en afbeeldingen, versleuteld op je eigen apparaat</title>
+  <meta name="description" content="Crypten Notes bewaart je notities en afbeeldingen in één versleutelde werkruimte op je eigen computer of telefoon, offline, op Windows, Linux en Android. Gratis, zonder account en zonder reclame." data-i18n-attr="content=txtSiteDescription">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#050b1f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#e9f0fc" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Crypten Notes">
+  <meta property="og:description" content="Notities en afbeeldingen in één versleutelde werkruimte: offline, bij elke opslag gecontroleerd, gratis." data-i18n-attr="content=txtSiteShareDescription">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../img/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="../img/logo-192.png">
+  <link rel="stylesheet" href="../css/site.css">
+  <!-- alternates:start (this page in every language: written by WebsitePages, docs/LANGUAGES.md) -->
+  <link rel="alternate" hreflang="ar" href="https://obi-tirips.github.io/crypten-notes/ar/">
+  <link rel="alternate" hreflang="bn-BD" href="https://obi-tirips.github.io/crypten-notes/bn-BD/">
+  <link rel="alternate" hreflang="zh-CN" href="https://obi-tirips.github.io/crypten-notes/zh-CN/">
+  <link rel="alternate" hreflang="nl-NL" href="https://obi-tirips.github.io/crypten-notes/nl-NL/">
+  <link rel="alternate" hreflang="en-US" href="https://obi-tirips.github.io/crypten-notes/">
+  <link rel="alternate" hreflang="fi-FI" href="https://obi-tirips.github.io/crypten-notes/fi-FI/">
+  <link rel="alternate" hreflang="fr-FR" href="https://obi-tirips.github.io/crypten-notes/fr-FR/">
+  <link rel="alternate" hreflang="de-DE" href="https://obi-tirips.github.io/crypten-notes/de-DE/">
+  <link rel="alternate" hreflang="el-GR" href="https://obi-tirips.github.io/crypten-notes/el-GR/">
+  <link rel="alternate" hreflang="hi-IN" href="https://obi-tirips.github.io/crypten-notes/hi-IN/">
+  <link rel="alternate" hreflang="hu-HU" href="https://obi-tirips.github.io/crypten-notes/hu-HU/">
+  <link rel="alternate" hreflang="id-ID" href="https://obi-tirips.github.io/crypten-notes/id-ID/">
+  <link rel="alternate" hreflang="it-IT" href="https://obi-tirips.github.io/crypten-notes/it-IT/">
+  <link rel="alternate" hreflang="ja-JP" href="https://obi-tirips.github.io/crypten-notes/ja-JP/">
+  <link rel="alternate" hreflang="ko-KR" href="https://obi-tirips.github.io/crypten-notes/ko-KR/">
+  <link rel="alternate" hreflang="ar-LB" href="https://obi-tirips.github.io/crypten-notes/ar-LB/">
+  <link rel="alternate" hreflang="nb-NO" href="https://obi-tirips.github.io/crypten-notes/nb-NO/">
+  <link rel="alternate" hreflang="pl-PL" href="https://obi-tirips.github.io/crypten-notes/pl-PL/">
+  <link rel="alternate" hreflang="pt-BR" href="https://obi-tirips.github.io/crypten-notes/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://obi-tirips.github.io/crypten-notes/pt-PT/">
+  <link rel="alternate" hreflang="ro-RO" href="https://obi-tirips.github.io/crypten-notes/ro-RO/">
+  <link rel="alternate" hreflang="ru-RU" href="https://obi-tirips.github.io/crypten-notes/ru-RU/">
+  <link rel="alternate" hreflang="es-ES" href="https://obi-tirips.github.io/crypten-notes/es-ES/">
+  <link rel="alternate" hreflang="sv-SE" href="https://obi-tirips.github.io/crypten-notes/sv-SE/">
+  <link rel="alternate" hreflang="th-TH" href="https://obi-tirips.github.io/crypten-notes/th-TH/">
+  <link rel="alternate" hreflang="tr-TR" href="https://obi-tirips.github.io/crypten-notes/tr-TR/">
+  <link rel="alternate" hreflang="ur-PK" href="https://obi-tirips.github.io/crypten-notes/ur-PK/">
+  <link rel="alternate" hreflang="vi-VN" href="https://obi-tirips.github.io/crypten-notes/vi-VN/">
+  <link rel="alternate" hreflang="x-default" href="https://obi-tirips.github.io/crypten-notes/">
+  <!-- alternates:end -->
+  <script src="../js/language.js"></script>
+</head>
+<body>
+<!-- Line icons: the desktop app's own Glyph.java paths on its 24 x 24 grid; download, menu, monitor and phone are the
+     website's, drawn the same way. -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="g-shield-lock" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M10 11.3 H14 A0.9 0.9 0 0 1 14.9 12.2 V14.9 A0.9 0.9 0 0 1 14 15.8 H10 A0.9 0.9 0 0 1 9.1 14.9 V12.2 A0.9 0.9 0 0 1 10 11.3 Z M10.4 11.3 V9.9 A1.6 1.6 0 0 1 13.6 9.9 V11.3 M12 13.55 h0.01"/></symbol>
+  <symbol id="g-shield-check" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M8.9 12.1 L11.1 14.3 L15.3 10"/></symbol>
+  <symbol id="g-layers" viewBox="0 0 24 24"><path d="M12 3.6 L20.4 8 L12 12.4 L3.6 8 Z M3.6 12 L12 16.4 L20.4 12 M3.6 16 L12 20.4 L20.4 16"/></symbol>
+  <symbol id="g-key" viewBox="0 0 24 24"><path d="M11.4 16.3 A3.7 3.7 0 1 1 4 16.3 A3.7 3.7 0 1 1 11.4 16.3 Z M10.3 13.7 L19.6 4.4 M16.3 7.7 L18.6 10 M14 10 L15.8 11.8"/></symbol>
+  <symbol id="g-padlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.6 8 V10.6 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-password" viewBox="0 0 24 24"><path d="M6.6 10.4 H17.4 A2.2 2.2 0 0 1 19.6 12.6 V18 A2.2 2.2 0 0 1 17.4 20.2 H6.6 A2.2 2.2 0 0 1 4.4 18 V12.6 A2.2 2.2 0 0 1 6.6 10.4 Z M8.2 10.4 V7.8 A3.8 3.8 0 0 1 15.8 7.8 V10.4 M8.7 15.3 h0.01 M12 15.3 h0.01 M15.3 15.3 h0.01"/></symbol>
+  <symbol id="g-info" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 11 V16.6 M12 7.9 h0.01"/></symbol>
+  <symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13.3 2.7 L5.7 13.4 H11.6 L10.7 21.3 L18.3 10.6 H12.4 Z"/></symbol>
+  <symbol id="g-arrow-up" viewBox="0 0 24 24"><path d="M12 19.4 V4.8 M6.4 10.4 L12 4.8 L17.6 10.4"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="M5 12.7 L9.7 17.4 L19.1 7.3"/></symbol>
+  <symbol id="g-warning" viewBox="0 0 24 24"><path d="M12 3.8 L20.8 19.6 H3.2 Z M12 9.8 V14 M12 16.9 h0.01"/></symbol>
+  <symbol id="g-refresh" viewBox="0 0 24 24"><path d="M19.3 13.6 A7.4 7.4 0 1 1 17.7 7.3 L19.6 8.2 M19.6 3.6 V8.2 H15"/></symbol>
+  <symbol id="g-swap" viewBox="0 0 24 24"><path d="M5 8.4 H18.6 M15.2 5 L18.6 8.4 L15.2 11.8 M19 15.6 H5.4 M8.8 12.2 L5.4 15.6 L8.8 19"/></symbol>
+  <symbol id="g-heart" viewBox="0 0 24 24"><path d="M12 20 C8.6 17.7 3.6 14.1 3.6 9.4 A4.4 4.4 0 0 1 12 7.5 A4.4 4.4 0 0 1 20.4 9.4 C20.4 14.1 15.4 17.7 12 20 Z"/></symbol>
+  <symbol id="g-globe" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M3 12 H21 M12 3 A13 13 0 0 0 12 21 A13 13 0 0 0 12 3"/></symbol>
+  <symbol id="g-sun" viewBox="0 0 24 24"><path d="M15.8 12 A3.8 3.8 0 1 1 8.2 12 A3.8 3.8 0 1 1 15.8 12 Z M18.6 12 L21.1 12 M16.67 16.67 L18.43 18.43 M12 18.6 L12 21.1 M7.33 16.67 L5.57 18.43 M5.4 12 L2.9 12 M7.33 7.33 L5.57 5.57 M12 5.4 L12 2.9 M16.67 7.33 L18.43 5.57"/></symbol>
+  <symbol id="g-moon" viewBox="0 0 24 24"><path d="M19.4 14.7 A8 8 0 1 1 9.3 4.6 A6.3 6.3 0 0 0 19.4 14.7 Z"/></symbol>
+  <symbol id="g-copy" viewBox="0 0 24 24"><path d="M10.2 8.4 H18.2 A1.8 1.8 0 0 1 20 10.2 V18.2 A1.8 1.8 0 0 1 18.2 20 H10.2 A1.8 1.8 0 0 1 8.4 18.2 V10.2 A1.8 1.8 0 0 1 10.2 8.4 Z M15.6 8.4 V5.8 A1.8 1.8 0 0 0 13.8 4 H5.8 A1.8 1.8 0 0 0 4 5.8 V13.8 A1.8 1.8 0 0 0 5.8 15.6 H8.4"/></symbol>
+  <symbol id="g-clock" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 7.2 V12 L15.4 14.2"/></symbol>
+  <symbol id="g-edit" viewBox="0 0 24 24"><path d="M4.6 19.4 L5.4 15.6 L15.6 5.4 A1.8 1.8 0 0 1 18.2 5.4 L18.6 5.8 A1.8 1.8 0 0 1 18.6 8.4 L8.4 18.6 Z M13.8 7.2 L16.8 10.2"/></symbol>
+  <symbol id="g-picture" viewBox="0 0 24 24"><path d="M5.6 5 H18.4 A2 2 0 0 1 20.4 7 V17 A2 2 0 0 1 18.4 19 H5.6 A2 2 0 0 1 3.6 17 V7 A2 2 0 0 1 5.6 5 Z M10.3 9.8 A1.7 1.7 0 1 1 6.9 9.8 A1.7 1.7 0 1 1 10.3 9.8 Z M4 17.2 L9.6 12.6 L13 15.6 L16.2 12.4 L20 16"/></symbol>
+  <symbol id="g-folder" viewBox="0 0 24 24"><path d="M3.4 7.2 A1.8 1.8 0 0 1 5.2 5.4 H9.4 L11.4 7.6 H18.8 A1.8 1.8 0 0 1 20.6 9.4 V17.6 A1.8 1.8 0 0 1 18.8 19.4 H5.2 A1.8 1.8 0 0 1 3.4 17.6 Z"/></symbol>
+  <symbol id="g-search" viewBox="0 0 24 24"><path d="M16.8 10.6 A6.2 6.2 0 1 1 4.4 10.6 A6.2 6.2 0 1 1 16.8 10.6 Z M15.2 15.2 L20 20"/></symbol>
+  <symbol id="g-trash" viewBox="0 0 24 24"><path d="M4.6 6.8 H19.4 M9.6 6.8 V4.8 A0.8 0.8 0 0 1 10.4 4 H13.6 A0.8 0.8 0 0 1 14.4 4.8 V6.8 M6.6 6.8 L7.4 19.1 A1.4 1.4 0 0 0 8.8 20.4 H15.2 A1.4 1.4 0 0 0 16.6 19.1 L17.4 6.8 M10.2 10.6 V16.6 M13.8 10.6 V16.6"/></symbol>
+  <symbol id="g-file" viewBox="0 0 24 24"><path d="M14 3.2 H7.3 A1.8 1.8 0 0 0 5.5 5 V19 A1.8 1.8 0 0 0 7.3 20.8 H16.7 A1.8 1.8 0 0 0 18.5 19 V7.7 Z M14 3.2 V7.7 H18.5 M8.6 11.8 H15.4 M8.6 15.2 H13.2"/></symbol>
+  <symbol id="g-plus" viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></symbol>
+  <symbol id="g-download" viewBox="0 0 24 24"><path d="M12 4.2 V15.4 M6.8 10.2 L12 15.4 L17.2 10.2 M5 19.6 H19"/></symbol>
+  <symbol id="g-menu" viewBox="0 0 24 24"><path d="M4.4 7 H19.6 M4.4 12 H19.6 M4.4 17 H19.6"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M5.4 5.6 H18.6 A2 2 0 0 1 20.6 7.6 V16.4 A2 2 0 0 1 18.6 18.4 H5.4 A2 2 0 0 1 3.4 16.4 V7.6 A2 2 0 0 1 5.4 5.6 Z M4.2 7.4 L12 12.8 L19.8 7.4"/></symbol>
+  <symbol id="g-monitor" viewBox="0 0 24 24"><path d="M4.8 4.4 H19.2 A1.8 1.8 0 0 1 21 6.2 V14.6 A1.8 1.8 0 0 1 19.2 16.4 H4.8 A1.8 1.8 0 0 1 3 14.6 V6.2 A1.8 1.8 0 0 1 4.8 4.4 Z M8.6 20 H15.4 M12 16.4 V20"/></symbol>
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M9 2.8 H15 A2 2 0 0 1 17 4.8 V19.2 A2 2 0 0 1 15 21.2 H9 A2 2 0 0 1 7 19.2 V4.8 A2 2 0 0 1 9 2.8 Z M10.6 18.2 H13.4"/></symbol>
+</svg>
+<canvas class="backdrop" aria-hidden="true"></canvas>
+<a class="skip" href="#main" data-i18n="lnkSiteSkip">Naar de inhoud</a>
+
+<header class="bar">
+  <div class="container bar-inner">
+    <a class="brand" href="#home" aria-label="Crypten Notes, naar boven" data-i18n-attr="aria-label=altSiteBrand">
+      <img class="brand-mark" src="../img/logo-192.png" width="40" height="40" alt="">
+      <span class="brand-name"><b>Crypten</b><span>Notes</span></span>
+    </a>
+    <button class="button button-ghost menu-button" type="button" data-menu-button aria-controls="site-nav" aria-expanded="false" hidden data-i18n="btnSiteMenu"><svg class="glyph" aria-hidden="true"><use href="#g-menu"/></svg>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Onderdelen" data-i18n-attr="aria-label=altSiteSections">
+      <ul>
+        <li><a href="#about" data-i18n="mnuSiteAbout">Wat het is</a></li>
+        <li><a href="#features" data-i18n="mnuSiteFeatures">Functies</a></li>
+        <li><a href="#security" data-i18n="mnuSiteSecurity">Beveiliging</a></li>
+        <li><a href="#download" data-i18n="mnuSiteDownload">Downloaden</a></li>
+        <li><a href="#donate" data-i18n="mnuSiteDonate">Doneren</a></li>
+        <li><a href="#contact" data-i18n="mnuSiteContact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- languages:start (the language menu, at the bar's end: written by WebsitePages, docs/LANGUAGES.md) -->
+    <details class="language-menu" data-language-menu>
+      <summary class="icon-button language-toggle" aria-label="Taal" title="Taal">
+        <svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg><span class="language-code">nl-NL</span>
+      </summary>
+      <ul class="language-list">
+        <li><a dir="ltr" href="../ar/" hreflang="ar" data-language="ar">Arabic ar - <span lang="ar">العربية</span> ar</a></li>
+        <li><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" data-language="bn-BD">Bengali bn-BD - <span lang="bn-BD">বাংলা</span> bn-BD</a></li>
+        <li><a dir="ltr" href="../zh-CN/" hreflang="zh-CN" data-language="zh-CN">Chinese zh-CN - <span lang="zh-CN">简体中文</span> zh-CN</a></li>
+        <li><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" data-language="nl-NL" aria-current="true">Dutch nl-NL - <span lang="nl-NL">Nederlands</span> nl-NL</a></li>
+        <li><a dir="ltr" href="../en-US/" hreflang="en-US" data-language="en-US">English en-US - <span lang="en-US">English</span> en-US</a></li>
+        <li><a dir="ltr" href="../fi-FI/" hreflang="fi-FI" data-language="fi-FI">Finnish fi-FI - <span lang="fi-FI">Suomi</span> fi-FI</a></li>
+        <li><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" data-language="fr-FR">French fr-FR - <span lang="fr-FR">Français</span> fr-FR</a></li>
+        <li><a dir="ltr" href="../de-DE/" hreflang="de-DE" data-language="de-DE">German de-DE - <span lang="de-DE">Deutsch</span> de-DE</a></li>
+        <li><a dir="ltr" href="../el-GR/" hreflang="el-GR" data-language="el-GR">Greek el-GR - <span lang="el-GR">Ελληνικά</span> el-GR</a></li>
+        <li><a dir="ltr" href="../hi-IN/" hreflang="hi-IN" data-language="hi-IN">Hindi hi-IN - <span lang="hi-IN">हिन्दी</span> hi-IN</a></li>
+        <li><a dir="ltr" href="../hu-HU/" hreflang="hu-HU" data-language="hu-HU">Hungarian hu-HU - <span lang="hu-HU">Magyar</span> hu-HU</a></li>
+        <li><a dir="ltr" href="../id-ID/" hreflang="id-ID" data-language="id-ID">Indonesian id-ID - <span lang="id-ID">Bahasa Indonesia</span> id-ID</a></li>
+        <li><a dir="ltr" href="../it-IT/" hreflang="it-IT" data-language="it-IT">Italian it-IT - <span lang="it-IT">Italiano</span> it-IT</a></li>
+        <li><a dir="ltr" href="../ja-JP/" hreflang="ja-JP" data-language="ja-JP">Japanese ja-JP - <span lang="ja-JP">日本語</span> ja-JP</a></li>
+        <li><a dir="ltr" href="../ko-KR/" hreflang="ko-KR" data-language="ko-KR">Korean ko-KR - <span lang="ko-KR">한국어</span> ko-KR</a></li>
+        <li><a dir="ltr" href="../ar-LB/" hreflang="ar-LB" data-language="ar-LB">Lebanese ar-LB - <span lang="ar-LB">اللبنانية</span> ar-LB</a></li>
+        <li><a dir="ltr" href="../nb-NO/" hreflang="nb-NO" data-language="nb-NO">Norwegian nb-NO - <span lang="nb-NO">Norsk bokmål</span> nb-NO</a></li>
+        <li><a dir="ltr" href="../pl-PL/" hreflang="pl-PL" data-language="pl-PL">Polish pl-PL - <span lang="pl-PL">Polski</span> pl-PL</a></li>
+        <li><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" data-language="pt-BR">Portuguese pt-BR - <span lang="pt-BR">Português</span> pt-BR</a></li>
+        <li><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" data-language="pt-PT">Portuguese pt-PT - <span lang="pt-PT">Português</span> pt-PT</a></li>
+        <li><a dir="ltr" href="../ro-RO/" hreflang="ro-RO" data-language="ro-RO">Romanian ro-RO - <span lang="ro-RO">Română</span> ro-RO</a></li>
+        <li><a dir="ltr" href="../ru-RU/" hreflang="ru-RU" data-language="ru-RU">Russian ru-RU - <span lang="ru-RU">Русский</span> ru-RU</a></li>
+        <li><a dir="ltr" href="../es-ES/" hreflang="es-ES" data-language="es-ES">Spanish es-ES - <span lang="es-ES">Español</span> es-ES</a></li>
+        <li><a dir="ltr" href="../sv-SE/" hreflang="sv-SE" data-language="sv-SE">Swedish sv-SE - <span lang="sv-SE">Svenska</span> sv-SE</a></li>
+        <li><a dir="ltr" href="../th-TH/" hreflang="th-TH" data-language="th-TH">Thai th-TH - <span lang="th-TH">ไทย</span> th-TH</a></li>
+        <li><a dir="ltr" href="../tr-TR/" hreflang="tr-TR" data-language="tr-TR">Turkish tr-TR - <span lang="tr-TR">Türkçe</span> tr-TR</a></li>
+        <li><a dir="ltr" href="../ur-PK/" hreflang="ur-PK" data-language="ur-PK">Urdu ur-PK - <span lang="ur-PK">اردو</span> ur-PK</a></li>
+        <li><a dir="ltr" href="../vi-VN/" hreflang="vi-VN" data-language="vi-VN">Vietnamese vi-VN - <span lang="vi-VN">Tiếng Việt</span> vi-VN</a></li>
+      </ul>
+    </details>
+    <!-- languages:end -->
+    <button class="theme-toggle" type="button" aria-label="Overschakelen naar het lichte thema" title="Overschakelen naar het lichte thema" data-label-light="Overschakelen naar het lichte thema" data-label-dark="Overschakelen naar het donkere thema" data-i18n-attr="aria-label=altSiteThemeLight;title=altSiteThemeLight;data-label-light=altSiteThemeLight;data-label-dark=altSiteThemeDark" data-theme-toggle hidden><svg class="glyph icon-sun" aria-hidden="true"><use href="#g-sun"/></svg><svg class="glyph icon-moon" aria-hidden="true"><use href="#g-moon"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==== Home =============================================================================================== -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow tone-green" data-i18n="lblSiteHeroEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Offline · Versleuteld · Gratis</p>
+          <h1 id="hero-title" data-i18n="ttlSiteHero">Je notities en afbeeldingen, <span class="accent">alleen</span> voor jouw ogen</h1>
+          <p class="hero-lead" data-i18n="txtSiteHeroLead">Crypten Notes bewaart wat je opschrijft, met de mappen en afbeeldingen ervan, in één werkruimte, versleuteld met AES-256-GCM onder een sleutelbestand en het wachtwoord ervan, op je eigen computer of telefoon. Het gaat nooit online.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#download" data-i18n="btnSiteDownload"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Downloaden</a>
+            <a class="button button-secondary" href="#security" data-i18n="btnSiteHowSafe"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg>Hoe het ze beschermt</a>
+          </div>
+          <p class="hero-note" data-i18n="txtSiteHeroNote">Versie <span data-i18n-part="version" data-version>0.0.1</span> · Windows en Linux · Android onderweg · van de makers van <a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a></p>
+        </div>
+        <figure class="shot">
+          <img src="../img/notes.webp" width="1440" height="900" alt="De notities van de desktop-app: links mappen en notities als kaarten, ernaast een geopende notitie met een kop, een takenlijst en een getekende afbeelding." decoding="async" data-i18n-attr="alt=altSiteNotesShot">
+          <figcaption data-i18n="txtSiteNotesShot">De notities van de desktop-app, met verzonnen inhoud.</figcaption>
+        </figure>
+      </div>
+
+      <div class="tiles">
+        <div class="tile tone-green"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg><b data-i18n="lblSiteTileEncrypted">Versleuteld</b><span data-i18n="txtSiteTileEncrypted">AES-256-GCM, sleutelbestand en wachtwoord</span></div>
+        <div class="tile tone-gold"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg><b data-i18n="lblSiteTileNotes">Notities en afbeeldingen</b><span data-i18n="txtSiteTileNotes">Koppen, lijsten, taken, foto’s</span></div>
+        <div class="tile tone-blue"><svg class="glyph" aria-hidden="true"><use href="#g-folder"/></svg><b data-i18n="lblSiteTileFolders">Mappen en kleuren</b><span data-i18n="txtSiteTileFolders">In elkaar, met kleuren, in jouw volgorde</span></div>
+        <div class="tile tone-purple"><svg class="glyph" aria-hidden="true"><use href="#g-clock"/></svg><b data-i18n="lblSiteTileVersions">Eerdere versies</b><span data-i18n="txtSiteTileVersions">Bewaard terwijl je schrijft, klaar om te herstellen</span></div>
+        <div class="tile tone-slate"><svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg><b data-i18n="lblSiteTileExport">Exporteren</b><span data-i18n="txtSiteTileExport">Alles in één bestand, standaard versleuteld</span></div>
+      </div>
+
+      <p class="strip"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span>AES-256-GCM</span><span data-i18n="lblSiteStripVerified">SHA3-512 bij elke opslag</span><span data-i18n="lblSiteStripVersions">Eerdere versies bewaard</span><span data-i18n="lblSiteStripOffline">Geen internet</span><span data-i18n="lblSiteStripSystems">Windows, Linux, Android</span></p>
+    </div>
+  </section>
+
+  <!-- ==== What it is ========================================================================================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteAboutEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Wat het is</p>
+        <h2 id="about-title" data-i18n="ttlSiteAbout">Een kluis voor wat je <span class="accent">opschrijft</span></h2>
+        <p class="section-lead" data-i18n="txtSiteAbout">In notities belandt van alles: plannen en zorgen, een brief van de dokter, de foto van een paspoort. Crypten Notes geeft ze één versleutelde, gecontroleerde en crashbestendige plek op je eigen apparaat. Het wordt gemaakt door de makers van Crypten, op de engine van Crypten.</p>
+      </header>
+      <div class="cards cards-2">
+        <article class="card tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg></span>
+          <h3 data-i18n="ttlSiteKeeps">Wat het bewaart</h3>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsNotes">Je notities, met koppen, lijsten, genummerde lijsten en taken, en met vette, cursieve, onderstreepte, doorgehaalde of gemarkeerde woorden.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsPictures">De afbeeldingen erin, tot 50 MiB per stuk, byte voor byte zoals je ze toevoegde.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsFolders">Mappen in mappen, tien kleuren en de volgorde die jij ze geeft.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsVersions">Eerdere versies van de hele werkruimte, en een prullenbak die een verwijderde notitie 30 dagen bewaart.</span></li>
+          </ul>
+        </article>
+        <article class="card tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSiteNever">Wat het nooit doet</h3>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverOnline">Het maakt nooit verbinding met internet: niets wordt ergens heen gestuurd, niets wordt online gecontroleerd.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverSyncs">Het synchroniseert je apparaten niet. Je notities gaan naar een ander apparaat als jij ze erheen brengt, in een versleutelde export of een back-up in je eigen cloud.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverReadable">Het laat nooit een leesbare kopie achter terwijl je werkt: geen tijdelijk bestand, geen voorbeeldweergave, geen zoekindex. Anderen kunnen alleen lezen waar jij om vraagt: een export zonder versleuteling, of een bijlage die je ergens anders opslaat of opent.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverRecovers">Het kan een verloren sleutelbestand of wachtwoord niet herstellen — niemand kan dat.</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Features ============================================================================================ -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-gold" data-i18n="lblSiteFeaturesEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg>Functies</p>
+        <h2 id="features-title" data-i18n="ttlSiteFeatures">Alles op zijn <span class="accent">plek</span></h2>
+        <p class="section-lead" data-i18n="txtSiteFeatures">Dezelfde app op een computer en op een telefoon, met hetzelfde sleutelbestand en wachtwoord. Wat je schrijft, wordt opgeslagen terwijl je schrijft.</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card feature tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureWrite">Schrijven</h3>
+          <p data-i18n="txtSiteFeatureWrite">Koppen, lijsten, genummerde lijsten en taken die je kunt afvinken, en vette, cursieve, onderstreepte, doorgehaalde of gemarkeerde woorden. In een notitie passen tot een miljoen tekens, en wat je typt is een ogenblik later opgeslagen.</p>
+        </article>
+        <article class="card feature tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-picture"/></svg></span>
+          <h3 data-i18n="ttlSiteFeaturePictures">Afbeeldingen toevoegen</h3>
+          <p data-i18n="txtSiteFeaturePictures">Uit een bestand, door ze op de notitie te slepen, of van het klembord; op een telefoon uit de galerij. Ze staan tussen de regels, en een klik toont er een groot.</p>
+        </article>
+        <article class="card feature tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-folder"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureFolders">Mappen en kleuren</h3>
+          <p data-i18n="txtSiteFeatureFolders">In een map kunnen mappen zitten, tot tien niveaus diep. Elke map krijgt een kleur en de plek waar je hem naartoe sleept.</p>
+        </article>
+        <article class="card feature tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-search"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureSearch">Zoeken en filteren</h3>
+          <p data-i18n="txtSiteFeatureSearch">Vind een notitie met willekeurige woorden uit de titel of de tekst, zonder dat hoofdletters of accenten tellen. Beperk de lijst tot een map, een kleur, favorieten, notities met afbeeldingen, bijlagen of openstaande taken.</p>
+        </article>
+        <article class="card feature tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-clock"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureVersions">Eerdere versies blijven bewaard</h3>
+          <p data-i18n="txtSiteFeatureVersions">Terwijl je schrijft, bewaart de app hoogstens eens per tien minuten een eerdere versie, tot vijftig stuks, en altijd een vlak voor iets wat niet ongedaan kan worden gemaakt. Elk ervan kan worden hersteld.</p>
+        </article>
+        <article class="card feature tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-trash"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureTrash">Een prullenbak met bedenktijd</h3>
+          <p data-i18n="txtSiteFeatureTrash">Een notitie die je verwijdert, blijft 30 dagen in de prullenbak, en de notities van een map die je verwijdert ook. Haal er een uit, verwijder haar definitief of leeg de prullenbak.</p>
+        </article>
+        <article class="card feature tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureClipboard">Kopiëren, dan vergeten</h3>
+          <p data-i18n="txtSiteFeatureClipboard">Wat je kopieert, verlaat het klembord na de tijd die je kiest — <span data-i18n-part="seconds">60</span> seconden tenzij je dat wijzigt, op een computer en op Android — terwijl de app aftelt.</p>
+        </article>
+        <article class="card feature tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureExport">Exporteren, importeren, je eigen cloud</h3>
+          <p data-i18n="txtSiteFeatureExport">Een export bevat elke notitie, elke afbeelding en elke bijlage: versleuteld met je sleutel, of leesbaar na een waarschuwing. Importeren herstelt hem als nieuwe werkruimte, of voegt hem samen met de werkruimte die je hebt. ‘Back-up maken in mijn cloud’ maakt één versleuteld bestand voor je eigen cloud.</p>
+        </article>
+        <article class="card feature tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureSecurity">Werkruimtebeveiliging</h3>
+          <p data-i18n="txtSiteFeatureSecurity">Eén actieve sleutel per werkruimte. Wijzig het wachtwoord ervan, of versleutel de hele werkruimte — met elke afbeelding, elke bijlage en elke bewaarde versie — opnieuw onder een nieuwe sleutel, stap voor stap, met aan het eind elk bestand gecontroleerd.</p>
+        </article>
+        <article class="card feature tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureLock">Een app-vergrendeling</h3>
+          <p data-i18n="txtSiteFeatureLock">Een eigen pincode, wachtwoord of patroon van de app, gevraagd bij elke start en nadat de app zichzelf heeft vergrendeld, bovenop het wachtwoord van de sleutel.</p>
+        </article>
+        <article class="card feature tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureAndroid">Android: vingerafdruk, gezicht of pincode</h3>
+          <p data-i18n="txtSiteFeatureAndroid">Ontgrendel met je vingerafdruk of gezicht, waar Android die als sterk beoordeelt, of met een pincode — vijf verkeerde pincodes wissen die. De schermen van de app zijn niet te zien in screenshots en bij de recente apps.</p>
+        </article>
+        <article class="card feature tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureDesktop">Windows en Linux</h3>
+          <p data-i18n="txtSiteFeatureDesktop">Een installatieprogramma, een draagbare map, een launcher of één jar op Windows; een jar op Linux. De werkruimte vergrendelt zichzelf na vijf minuten zonder activiteit, tenzij je een andere tijd kiest.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Security ============================================================================================ -->
+  <section class="section" id="security" aria-labelledby="security-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-green" data-i18n="lblSiteSecurityEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg>Beveiliging</p>
+        <h2 id="security-title" data-i18n="ttlSiteSecurity">Gebouwd zodat niets <span class="accent">verloren gaat</span></h2>
+        <p class="section-lead" data-i18n="txtSiteSecurity">De engine eronder is die van Crypten: hetzelfde sleutelbestand, dezelfde versleutelde container, hetzelfde journaal en dezelfde crashtests, met je notities erbovenop.</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityKey">Sleutelbestand en wachtwoord</h3>
+          <p data-i18n="txtSiteSecurityKey">De app maakt je sleutelbestand; jij kiest het wachtwoord, schrijft het op en typt het opnieuw om het te bewijzen. Zonder beide kan geen werkruimte en geen versleutelde export worden geopend — door niemand.</p>
+        </article>
+        <article class="card tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3>AES-256-GCM</h3>
+          <p data-i18n="txtSiteSecurityAes">Al je tekst is één versleuteld bestand, en elke afbeelding en elke bijlage is er nog een. Elk bestand is verzegeld in geauthenticeerde segmenten van 1 MiB, onder een nieuwe sleutel, afgeleid van je sleutelbestand, dat Argon2id met je wachtwoord vergrendelt.</p>
+        </article>
+        <article class="card tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityVerified">Bij elke opslag gecontroleerd</h3>
+          <p data-i18n="txtSiteSecurityVerified">Elke opslag wordt opnieuw ontsleuteld en vergeleken voordat ze de plaats van de vorige inneemt, met de SHA3-512 van de onversleutelde gegevens en van het versleutelde bestand ernaast. Elke keer openen controleert beide.</p>
+        </article>
+        <article class="card tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityCrash">Crashbestendig</h3>
+          <p data-i18n="txtSiteSecurityCrash">Elke opslag wordt stap voor stap vastgelegd voordat hij begint. Als de computer halverwege stopt, maakt de volgende start hem af of draait hem terug: je krijgt de versie ervoor of de versie erna, nooit een halve.</p>
+        </article>
+        <article class="card tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file"/></svg></span>
+          <h3 data-i18n="ttlAboutNothingReadable">Niets leesbaars op de schijf</h3>
+          <p data-i18n="txtAboutNothingReadable">Geen tijdelijk bestand, geen voorbeeldweergave en geen zoekindex: je notities, afbeeldingen en bijlagen zijn alleen te lezen in het venster van de app, tenzij je er een kopie van opslaat. Wat je kopieert, verlaat het klembord na de tijd in Instellingen.</p>
+        </article>
+        <article class="card tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityOffline">Altijd offline</h3>
+          <p data-i18n="txtSiteSecurityOffline">Geen account, geen servers, geen analyses, geen tracking, geen crashrapporten. De Android-app heeft helemaal geen toestemming om internet te gebruiken, en de build mislukt als een bibliotheek erom vraagt.</p>
+        </article>
+      </div>
+
+      <article class="card under-the-hood">
+        <h3 data-i18n="ttlSiteHood">Onder de motorkap</h3>
+        <dl>
+          <dt data-i18n="lblSiteHoodEncryption">Versleuteling</dt><dd data-i18n="txtSiteHoodEncryption">AES-256-GCM (cryptografieversie CV1 van Crypten, via Bouncy Castle), in geauthenticeerde segmenten van 1 MiB</dd>
+          <dt data-i18n="lblSiteHoodKey">Sleutelbestand</dt><dd data-i18n="txtSiteHoodKey"><code data-i18n-part="format">crypten-key/1</code> van Crypten, met je wachtwoord vergrendeld via Argon2id</dd>
+          <dt data-i18n="lblSiteHoodChecks">Controles</dt><dd data-i18n="txtSiteHoodChecks">SHA3-512 van de onversleutelde gegevens en van het versleutelde bestand, naast elke versie; de SHA3-512 van elke afbeelding en elke bijlage, bij de notities</dd>
+          <dt data-i18n="lblSiteHoodWorkspace">Notities</dt><dd data-i18n="txtSiteHoodWorkspace">JSON (<code data-i18n-part="format">crypten-notes-data/1</code>), alleen in het geheugen zolang de werkruimte open is; op de schijf alleen versleuteld</dd>
+          <dt data-i18n="lblSiteHoodPictures">Afbeeldingen</dt><dd data-i18n="txtSiteHoodPictures">JPEG, PNG, GIF en BMP, elk in een bestand van Cryptens eigen formaat, met een willekeurige id als naam</dd>
+          <dt data-i18n="lblSiteHoodSignatures">Handtekeningen</dt><dd data-i18n="txtSiteHoodSignatures">ML-DSA-87 (FIPS 204), over de donatiegegevens en elke uitgave</dd>
+        </dl>
+      </article>
+
+      <!-- What the apps say on About, word for word (WebsiteTest). -->
+      <div class="cards cards-2 honest">
+        <article class="card tone-amber">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlAboutVisible">Wat versleuteling niet verbergt</h3>
+          <p data-i18n="txtAboutVisible">Dat de werkruimte er is, hoe ze heet, welke sleutel ze nodig heeft, wanneer en met welke versie van de app ze is gemaakt en opgeslagen, hoeveel eerdere versies, afbeeldingen en bijlagen ze heeft en hoe groot haar bestanden zijn. Nooit een titel, een woord of de naam van een afbeelding of bijlage.</p>
+        </article>
+        <article class="card tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-picture"/></svg></span>
+          <h3 data-i18n="ttlAboutPictures">Afbeeldingen blijven zoals ze zijn</h3>
+          <p data-i18n="txtAboutPictures">Een afbeelding wordt byte voor byte bewaard, met alles wat ze meedraagt: een foto kan vertellen waar en wanneer ze is gemaakt. In de werkruimte is dat net als de rest versleuteld; wie de afbeelding van je krijgt, kan het lezen.</p>
+        </article>
+      </div>
+
+      <aside class="warning" aria-labelledby="warning-title">
+        <h3 id="warning-title" data-i18n="ttlSafety"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>We zullen nooit om je wachtwoord, je sleutels of je gegevens vragen</h3>
+        <p data-i18n="txtSafety">Niemand van Crypten Notes — niet onze ontwikkelaars, niet ons ‘bedrijf’ (we zijn niet als bedrijf geclassificeerd en worden niet als bedrijf gerund), echt niemand — zal je ooit vragen om je wachtwoord, je sleutelbestanden, je notities of welke gegevens van je dan ook. Niet per e-mail, niet in een bericht, niet aan de telefoon, om geen enkele reden.</p>
+        <div class="warning-points">
+          <div>
+            <h4 data-i18n="ttlSafetyFakeEmails">Pas op voor nep-e-mails</h4>
+            <p data-i18n="txtSafetyFakeEmails">Oplichters kunnen onze naam en ons uiterlijk kopiëren. Schrijf alleen naar ons officiële adres, het adres onder Contact, en controleer altijd van wie een bericht echt komt voordat je antwoordt, de links opent of downloadt wat het meestuurt.</p>
+          </div>
+          <div>
+            <h4 data-i18n="ttlSafetyLost">Kwijt is kwijt</h4>
+            <p data-i18n="txtSafetyLost">Als je je wachtwoord vergeet of je sleutelbestand kwijtraakt, kunnen wij ze niet terughalen — en niemand anders ook niet. Dat is geen gebrek: sterke versleuteling is zo gebouwd dat ze nooit gekraakt of teruggedraaid kan worden.</p>
+          </div>
+          <div>
+            <h4 data-i18n="ttlSafetyRecovery">Wantrouw elk ‘herstel’-aanbod</h4>
+            <p data-i18n="txtSafetyRecovery">Wie aanbiedt je wachtwoord te herstellen of je werkruimte zonder de sleutel te openen, belooft precies wat sterke versleuteling moet voorkomen. Denk honderd keer na voordat je je sleutels of bestanden naar iemand stuurt.</p>
+          </div>
+        </div>
+        <p class="warning-again" data-i18n="txtSafetyAgain">Nog één keer: we zullen nooit om je wachtwoord, je sleutels of je gegevens vragen.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Download ============================================================================================ -->
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteDownloadEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Downloaden</p>
+        <h2 id="download-title" data-i18n="ttlSiteDownload">Download Crypten <span class="accent">Notes</span></h2>
+        <p class="section-lead" data-i18n="txtSiteDownload">Versie <span data-i18n-part="version" data-version>0.0.1</span> voor Windows en Linux; Android is onderweg naar Google Play. Geen account en geen aanmelding: download het en begin.</p>
+      </header>
+
+
+      <div class="release">
+        <img src="../img/logo-192.png" width="64" height="64" alt="">
+        <div>
+          <p class="release-name">Crypten Notes <span data-version>0.0.1</span></p>
+          <p class="release-meta" data-i18n="lblSiteReleaseMeta">Gratis · Windows · Linux · Android onderweg</p>
+        </div>
+      </div>
+
+      <div class="tabs" data-tabs="os">
+        <div class="tablist" role="tablist" aria-label="Je systeem" data-i18n-attr="aria-label=altSiteSystems">
+          <button class="tab" type="button" role="tab" id="tab-windows" aria-controls="os-windows" aria-selected="true"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Windows</button>
+          <button class="tab" type="button" role="tab" id="tab-android" aria-controls="os-android" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg>Android</button>
+          <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="os-linux" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Linux</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-windows" aria-labelledby="tab-windows" tabindex="0">
+          <h3 class="panel-title">Windows</h3>
+          <div class="runners">
+            <article class="runner tone-brand" id="runner-installer">
+              <p class="runner-badge" data-i18n="lblSiteRecommended">Aanbevolen</p>
+              <h4 data-i18n="ttlSiteRunnerInstaller"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Installatieprogramma</h4>
+              <p data-i18n="txtSiteRunnerInstaller">Installeert Crypten Notes met een eigen Java in Program Files, met een item in het Startmenu. Verwijder het via de Windows-instellingen; je sleutelbestanden en werkruimtes blijven waar je ze hebt opgeslagen.</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsNothing"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Heeft verder niets nodig</p>
+              <a class="button button-primary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_embeddedJRE27.exe" data-i18n="btnSiteDownloadInstaller">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Installatieprogramma downloaden
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_embeddedJRE27.exe</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">Handtekening en SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-installer" data-sha3>d37342c7 7b1435b9 475713ac 4ed23a6b 9e36e8ea f7d28236 3b397630 48cfa64b 8e2dc6be a0d90be8 7ac762fd 0035f9a6 768a8379 d5b57a93 98fa956d cf82a76b</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-installer" data-copy-joined data-copied="De SHA3-512 van het installatieprogramma is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedInstallerHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 kopiëren</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">Handtekening</p>
+                  <code class="hash runner-signature" id="signature-installer" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-installer" data-copied="De handtekening van het installatieprogramma is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedInstallerSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Handtekening kopiëren</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-green" id="runner-portable">
+              <h4 data-i18n="ttlSiteRunnerPortable"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Draagbaar</h4>
+              <p data-i18n="txtSiteRunnerPortable">Pak het uit waar je wilt en start <code data-i18n-part="exe">CryptenNotes.exe</code>. Er wordt niets geïnstalleerd, en het heeft zijn eigen Java bij zich.</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsNothing"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Heeft verder niets nodig</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_embeddedJRE27.zip" data-i18n="btnSiteDownloadZip">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.zip downloaden
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_embeddedJRE27.zip</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">Handtekening en SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-portable" data-sha3>98a89ea9 36b5d1d7 e84e1434 5e8937de bace6280 385f3902 05f6e0c3 fa2386bf aa2a8f81 5cd11ac4 3e757ac1 7dae570e 1d5baaa9 ab09f595 2c633e72 19191dfc</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-portable" data-copy-joined data-copied="De SHA3-512 van de .zip is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedZipHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 kopiëren</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">Handtekening</p>
+                  <code class="hash runner-signature" id="signature-portable" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-portable" data-copied="De handtekening van de .zip is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedZipSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Handtekening kopiëren</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-blue" id="runner-launcher">
+              <h4 data-i18n="ttlSiteRunnerLauncher"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Starter</h4>
+              <p data-i18n="txtSiteRunnerLauncher">Een kleine download die draait op de Java die al op je computer staat.</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Vereist Java 27 of nieuwer</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1.exe" data-i18n="btnSiteDownloadExe">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.exe downloaden
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1.exe</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">Handtekening en SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-launcher" data-sha3>49d91e83 f17fcb0a d3dd862e 1b6df343 84c8290e b504c49a bfad87f9 110fd297 7e01be94 7e46abf4 b64fe47b 1e13487c 59e76b2b b6c76f84 f65629a6 222fbfe6</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-launcher" data-copy-joined data-copied="De SHA3-512 van de .exe is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedExeHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 kopiëren</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">Handtekening</p>
+                  <code class="hash runner-signature" id="signature-launcher" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-launcher" data-copied="De handtekening van de .exe is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedExeSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Handtekening kopiëren</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-purple" id="runner-jar">
+              <h4 data-i18n="ttlSiteRunnerJar"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Jar</h4>
+              <p data-i18n="txtSiteRunnerJar">De app in één bestand. Dubbelklik erop, of voer <code data-i18n-part="command">java -jar crypten-notes_v0.0.1.jar</code> uit.</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Vereist Java 27 of nieuwer</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1.jar" data-i18n="btnSiteDownloadJar">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.jar downloaden
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1.jar</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">Handtekening en SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-jar" data-sha3>4aa92214 8126cf18 24956133 f1388f7e ef2a52a4 f9033a4b 80e500a1 76401498 14430b03 4421a59a b68b07e9 2a5140ed cac7a3b2 79e10f70 f406c555 730045c7</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-jar" data-copy-joined data-copied="De SHA3-512 van de .jar is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedJarHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 kopiëren</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">Handtekening</p>
+                  <code class="hash runner-signature" id="signature-jar" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-jar" data-copied="De handtekening van de .jar is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedJarSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Handtekening kopiëren</span></button>
+                </div>
+              </details>
+            </article>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-android" aria-labelledby="tab-android" tabindex="0">
+          <h3 class="panel-title">Android</h3>
+          <div class="card soon tone-green">
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg></span>
+            <div>
+              <h4 data-i18n="ttlSiteAndroidSoon">Onderweg naar Google Play</h4>
+              <p data-i18n="txtSiteAndroidSoon">De Android-app is ook klaar: dezelfde notities, sleutelbestanden en exports, ontgrendeld met je vingerafdruk, je gezicht of een pincode, en geen toestemming om internet te gebruiken. Hij komt alleen via Google Play; de link verschijnt hier zodra hij gepubliceerd is.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-linux" aria-labelledby="tab-linux" tabindex="0">
+          <h3 class="panel-title">Linux</h3>
+          <div class="runners runners-single">
+            <article class="runner tone-brand" id="runner-linux">
+              <h4 data-i18n="ttlSiteRunnerLinux"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Jar voor Linux</h4>
+              <p data-i18n="txtSiteRunnerLinux">De app in één bestand, met JavaFX voor Linux (x64). Voer <code data-i18n-part="command">java -jar crypten-notes_v0.0.1_linux.jar</code> uit, of open hem vanaf je bureaublad.</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Vereist Java 27 of nieuwer</p>
+              <a class="button button-primary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_linux.jar" data-i18n="btnSiteDownloadLinux">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Downloaden voor Linux
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_linux.jar</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">Handtekening en SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-linux" data-sha3>e3be9f6b 2d6b0842 a2d66bac a1ce04c0 f4838422 16744ad7 7d609d30 796b73e4 b17cfae6 db387b5e 90948751 af73860a a79d6983 1d45b7ff 4320d680 6698bdee</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-linux" data-copy-joined data-copied="De SHA3-512 van de Linux-jar is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedLinuxHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 kopiëren</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">Handtekening</p>
+                  <code class="hash runner-signature" id="signature-linux" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-linux" data-copied="De handtekening van de Linux-jar is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedLinuxSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Handtekening kopiëren</span></button>
+                </div>
+              </details>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards cards-2 download-notes">
+        <aside class="card tone-amber">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteFirstStart">Voor je eerste start</h3>
+          <p data-i18n="txtSiteFirstStart">Niets kan worden geopend zonder <strong>beide</strong>, het sleutelbestand en het wachtwoord ervan — de app zegt het bij de eerste start, en wij zeggen het hier. Bewaar een kopie van je sleutelbestand op een veilige plek, schrijf het wachtwoord op waar alleen jij het kunt vinden, en maak af en toe een versleutelde export van je werkruimte.</p>
+        </aside>
+        <aside class="card tone-green" id="check-download">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteCheck">Controleer je download</h3>
+          <p data-i18n="txtSiteCheck">Elk bestand van een uitgave is ondertekend met de eigen ML-DSA-87-sleutel van Crypten Notes (FIPS 204, context <code data-i18n-part="context">crypten-notes-release-v1</code>), en de handtekening en SHA3-512 ervan staan eronder op deze pagina. ‘Over’ in de desktop-app toont de vingerafdruk van de sleutel, om met deze te vergelijken:</p>
+          <code class="hash hash-groups" data-key-fingerprint>d2b6cd24 6880c089 901861e1 b7b7dddc 75bf7792 c0684d9c ee467d55 de0f452c 3f14a04b 50229e58 859718a8 446d2a94 1016fb3e 15979be8 43091858 9906e839</code>
+          <p data-key-file data-i18n="txtSiteKeyFile">De publieke sleutel zelf, in Base58: <a href="../crypten-notes-signing-public-key.txt" data-i18n-part="file">crypten-notes-signing-public-key.txt</a>.</p>
+          <p data-i18n="txtHashToolsWhy">Controleer deze SHA3-512 ook met een tweede hulpmiddel, een dat niet Crypten Notes is: een gemanipuleerde kopie zou elk bestand echt kunnen noemen. Gratis hulpmiddelen die hem berekenen:</p>
+          <ul class="commands">
+            <li><span data-i18n="lblHashToolWindows">Windows 11 24H2 of nieuwer, ingebouwd</span><code>certutil -hashfile &lt;file&gt; SHA3-512</code></li>
+            <li><span data-i18n="lblHashToolLinux">Linux, met OpenSSL, op de meeste distributies geïnstalleerd</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+            <li><span data-i18n="lblHashToolPython">Windows en Linux, met Python 3 (op Windows py in plaats van python3)</span><code>python3 -c "import hashlib,sys; print(hashlib.sha3_512(open(sys.argv[1],'rb').read()).hexdigest())" &lt;file&gt;</code></li>
+            <li><span data-i18n="lblHashToolGitBash">Elke Windows, in Git Bash, uit Git for Windows</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+          </ul>
+          <p class="muted" data-i18n="txtSiteCheckFile"><code data-i18n-part="file">&lt;file&gt;</code> is het bestand dat je hebt gedownload.</p>
+        </aside>
+      </div>
+
+      <aside class="card tone-amber update" aria-labelledby="update-title">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+        <h3 id="update-title" data-i18n="ttlUpdates">Houd voor een update de versie die je hebt</h3>
+        <p data-i18n="txtUpdates">Elke nieuwe versie van Crypten Notes is gemaakt om de werkruimtes en exports te openen die eerdere versies schreven. Houd toch de versie die je nu gebruikt tot de nieuwe je werkruimte heeft geopend, en maak een versleutelde export voordat je bijwerkt.</p>
+        <p data-i18n="txtUpdatesDesktop">Eerdere versies staan in de meeste gevallen nog in de downloadgeschiedenis van de uitgaven van Crypten Notes op GitHub (github.com/obi-tirips/crypten-notes/releases) — maar op je eigen kopie van de runner die je nu gebruikt kun je rekenen.</p>
+        <p data-i18n="txtUpdatesAndroid">Google Play installeert updates vanzelf: om deze versie te houden tot je een nieuwe hebt gecontroleerd, open je Crypten Notes in Google Play, tik je op het menu met drie puntjes en vink je ‘Automatisch updaten inschakelen’ uit.</p>
+      </aside>
+
+      <aside class="card tone-purple update" aria-labelledby="recovery-title">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+        <h3 id="recovery-title" data-i18n="ttlUpdateRecovery">Als een nieuwe versie je werkruimte niet kan openen</h3>
+        <p data-i18n="txtUpdateRecovery">Elke nieuwe versie van Crypten Notes is gemaakt om te openen wat eerdere versies schreven. Lukt dat een keer niet, dan is er niets verloren: de bestanden van de werkruimte blijven onaangeroerd, en de versie die ze schreef opent ze nog steeds.</p>
+        <ol class="recovery-steps">
+          <li data-i18n="txtUpdateRecoveryStep1">Haal de oudere versie — de versie die je het laatst gebruikte. Je eigen kopie is het veiligst; eerdere versies staan in de meeste gevallen in de downloadgeschiedenis van de uitgaven van Crypten Notes op GitHub (github.com/obi-tirips/crypten-notes/releases).</li>
+          <li data-i18n="txtUpdateRecoveryStep2">Open in de oudere versie de werkruimte en maak een versleutelde export van alles (Exporteren, versleuteling aan).</li>
+          <li data-i18n="txtUpdateRecoveryStep3">Bewaar de export en de twee hashbestanden ervan op een plek die alleen jij kunt bereiken, samen met het sleutelbestand dat hem verzegelde.</li>
+          <li data-i18n="txtUpdateRecoveryStep4">Open de nieuwere versie en herstel die export als nieuwe werkruimte (‘Veilige werkruimte herstellen’, op Werkruimte of bij Importeren), met dezelfde sleutel.</li>
+          <li data-i18n="txtUpdateRecoveryStep5">Controleer of elke map, notitie, afbeelding en bijlage er is voordat je alleen de nieuwere versie gebruikt. Houd de werkruimte van de oudere versie tot je dat hebt gedaan.</li>
+        </ol>
+        <p data-i18n="txtUpdateRecoveryWhich">Welke versie haar schreef: de beschrijving van de werkruimte (crypten-notes-workspace.properties, een tekstbestand in haar map) noemt de app en versie die haar maakten en die haar het laatst opsloegen, en een sleutelbestand noemt de versie die het maakte.</p>
+        <p data-i18n="txtUpdateRecoveryDesktop">Bewaar op een computer de runner van elke versie in een eigen map. Er draait maar één Crypten Notes tegelijk: sluit de ene af voordat je de andere start.</p>
+        <p data-i18n="txtUpdateRecoveryAndroid">Google Play biedt alleen de nieuwste versie aan, dus een oudere Android-app kan daar niet opnieuw worden geïnstalleerd. Laat het zo ver niet komen: bewaar een recente versleutelde export en een kopie van het sleutelbestand ervan buiten de telefoon (Exporteren; Beveiliging van de werkruimte, ‘Actieve sleutel’). Kan een nieuwere versie je werkruimte ooit niet openen, herstel die export dan met de desktop-app van de versie die hem maakte — die leest de exports en sleutelbestanden van de Android-app — en volg daar deze stappen.</p>
+        <p data-i18n="txtUpdateRecoveryRescue">Het laatste redmiddel, als geen enkele versie haar opent: Crypten zelf — de app voor bestandsversleuteling waarop Crypten Notes is gebouwd — ontsleutelt een versleutelde export tot een gewoon zipbestand, met je notities als JSON en je afbeeldingen en bijlagen zoals ze waren, met hetzelfde sleutelbestand en wachtwoord. Het ontsleutelt ook de bestanden van een werkruimte: workspace.json.crypten en elke afbeelding en bijlage in de map images ervan. Bewaar wat het ontsleutelt alleen zo lang als je het nodig hebt.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Donate ============================================================================================== -->
+  <section class="section" id="donate" aria-labelledby="donate-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-red" data-i18n="lblSiteDonateEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>Doneren</p>
+        <h2 id="donate-title" data-i18n="ttlSiteDonate">Steun Crypten <span class="accent">Notes</span></h2>
+        <p class="section-lead" data-i18n="txtSiteDonate">Het is gratis, heeft geen reclame en verzamelt niets. Als je er iets aan hebt, houdt een donatie het in de lucht.</p>
+      </header>
+
+      <div class="donate">
+        <article class="card tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>
+          <h3 data-i18n="ttlSiteThanks">Bedankt dat je eraan denkt</h3>
+          <p data-i18n="txtSiteThanks">Crypten Notes wordt gemaakt zonder enig commercieel doel: geen prijs, geen abonnement, geen advertenties, niets te kopen in de app. Een donatie ontgrendelt niets — de app is voor iedereen hetzelfde — maar betaalt de tijd die nodig is om hem actueel te houden, elk bericht te beantwoorden en elke fout te verhelpen.</p>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg><span data-i18n="txtSiteThanksVersions">Nieuwe versies naarmate Windows, Linux, Android en cryptografie zich ontwikkelen.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg><span data-i18n="txtSiteThanksAnswers">Antwoord op elke e-mail, en oplossingen voor elke gemelde bug.</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg><span data-i18n="txtSiteThanksSoftware">Crypten, Crypten Wallet Organizer, Crypten Notes en de software die nog komt.</span></li>
+          </ul>
+        </article>
+
+        <div class="card">
+          <h3 data-i18n="ttlSiteHowDonate">Zo doneer je</h3>
+          <p class="muted" data-i18n="txtSiteHowDonate">Scan een code met je wallet-app, of kopieer het adres. Stuur alleen de cryptovaluta die een kaart noemt, via het netwerk dat hij noemt: munten die via een ander netwerk worden gestuurd, kunnen voorgoed verloren gaan.</p>
+
+          <div class="tabs wallet-menu" data-tabs="wallet" data-qr-label="QR-code van het {name}-adres" data-i18n-attr="data-qr-label=altSiteQrCode">
+            <div class="tablist coin-list" role="tablist" aria-label="Cryptovaluta" aria-orientation="vertical" data-i18n-attr="aria-label=altSiteCryptocurrency">
+              <button class="tab coin" type="button" role="tab" id="coin-bitcoin" aria-controls="wallet-bitcoin" aria-selected="true"><span class="coin-ticker">BTC</span><span class="coin-name">Bitcoin</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-ethereum" aria-controls="wallet-ethereum" aria-selected="false" tabindex="-1"><span class="coin-ticker">ETH</span><span class="coin-name">Ethereum USDC</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-solana" aria-controls="wallet-solana" aria-selected="false" tabindex="-1"><span class="coin-ticker">SOL</span><span class="coin-name">Solana</span></button>
+            </div>
+
+            <div>
+              <!-- The wallets of support.yaml, in its order; core-desktop's WebsiteTest compares them. -->
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-bitcoin" aria-labelledby="coin-bitcoin">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Bitcoin</h4>
+                  <p class="wallet-network">Bitcoin mainnet</p>
+                  <code class="wallet-address" id="address-bitcoin">bc1qkau5dwwvnjw7x8rs0eae4mjdedsudwcnvp08qa</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-bitcoin" data-copied="Het Bitcoin-adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedBitcoin"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Adres kopiëren</span></button>
+                </div>
+              </article>
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-ethereum" aria-labelledby="coin-ethereum">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Ethereum USDC</h4>
+                  <p class="wallet-network">Ethereum mainnet (ERC-20)</p>
+                  <code class="wallet-address" id="address-ethereum">0x5a12B72aC43De48F218ca638AC3fa3A1c145158B</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-ethereum" data-copied="Het Ethereum USDC-adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedEthereum"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Adres kopiëren</span></button>
+                </div>
+              </article>
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-solana" aria-labelledby="coin-solana">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Solana</h4>
+                  <p class="wallet-network">Solana mainnet</p>
+                  <code class="wallet-address" id="address-solana">GLFXSGpupRF4ash1K8Z64Xp4jX7pZscgNhxnVZz4D678</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-solana" data-copied="Het Solana-adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedSolana"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Adres kopiëren</span></button>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="muted" data-i18n="txtSiteSendOnly">Stuur alleen via het netwerk van de kaart. Vergelijk het adres dat je plakt teken voor teken met dat hier.</p>
+
+          <div class="fingerprint">
+            <h3 data-i18n="ttlSiteFingerprint">Controleer de adressen</h3>
+            <p class="muted" data-i18n="txtSiteFingerprint">Elke kopie van Crypten Notes controleert bij elke start zijn donatiegegevens — deze adressen, ons contactadres en de naam van de ontwikkelaar, Obi Tirips — tegen hun SHA3-512-vingerafdruk, en start niet als ze afwijken. Dit is die vingerafdruk:</p>
+            <code class="hash" id="donation-hash">e310e1077aed007694ed157eb94a84b4ae3da326c01ac47dca0bcd46eb9d6f6b9ccbf82a93d7be09424b7edd4ce10a5b5c0584404400513f4114c0d64cbc7b21</code>
+            <button class="button button-ghost copy" type="button" data-copy="#donation-hash" data-copied="De vingerafdruk is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedFingerprint"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyFingerprint">Vingerafdruk kopiëren</span></button>
+            <p class="muted" data-i18n="txtSiteFingerprintSigned">Ze zijn ook ondertekend, met de eigen ML-DSA-87-sleutel van Crypten Notes, die elke kopie meedraagt en waartegen hij ze controleert — de sleutel onder <a href="#check-download" data-i18n-part="check" data-i18n="lnkSiteCheckDownload">Controleer je download</a>:</p>
+            <code class="hash hash-groups" data-key-fingerprint>d2b6cd24 6880c089 901861e1 b7b7dddc 75bf7792 c0684d9c ee467d55 de0f452c 3f14a04b 50229e58 859718a8 446d2a94 1016fb3e 15979be8 43091858 9906e839</code>
+          </div>
+        </div>
+      </div>
+
+      <article class="card tone-blue refunds">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+        <h3 data-i18n="ttlSiteRefunds">Te veel of het verkeerde bedrag gestuurd?</h3>
+        <p data-i18n="txtSiteRefunds">Een per vergissing gestuurde donatie gaat terug als je erom vraagt binnen de termijn hieronder — helemaal, of het deel dat je niet wilde geven. Schrijf ons (onder <a href="#contact" data-i18n-part="contact" data-i18n="lnkSiteContact">Contact</a>, of in ‘Over’ in de desktop-app: ‘Verzoek om een donatie te wijzigen’).</p>
+        <ol class="rules">
+          <li data-i18n="txtRefundRule1">Schrijf ons binnen 30 dagen na de dag waarop je de donatie stuurde.</li>
+          <li data-i18n="txtRefundRule2">Stuur ons de transactie-id van de donatie.</li>
+          <li data-i18n="txtRefundRule3">Stuur ons het walletadres waarvandaan je haar stuurde — hetzelfde dat de transactie toont.</li>
+          <li data-i18n="txtRefundRule4">We sturen haar terug — helemaal, of het deel dat je niet wilde geven — alleen naar datzelfde adres.</li>
+        </ol>
+        <p class="muted" data-i18n="txtRefundReason">Waarom zo streng: iemand die nooit heeft gedoneerd, zou een donatie kunnen claimen en vragen haar naar hem te sturen. De transactie-id en het adres waar ze vandaan kwam, tonen dat de donatie van jou is, en ze gaat nergens anders heen terug.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==== Questions =========================================================================================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title" data-nav="contact">
+    <div class="container container-narrow">
+      <header class="section-head">
+        <p class="eyebrow tone-blue" data-i18n="lblSiteFaqEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Vragen</p>
+        <h2 id="faq-title" data-i18n="ttlSiteFaq">Goede vragen, eerlijke <span class="accent">antwoorden</span></h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary data-i18n="ttlSiteFaqFree">Is het echt gratis?</summary>
+          <p data-i18n="txtSiteFaqFree">Ja, voor iedereen. Er is geen account, geen abonnement, geen reclame en niets te kopen in de app. Donaties houden het in de lucht, maar ze zijn nooit verplicht en ontgrendelen niets.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqForgot">Wat als ik mijn wachtwoord vergeet of mijn sleutelbestand kwijtraak?</summary>
+          <p data-i18n="txtSiteFaqForgot">Dan kunnen de werkruimte en elke versleutelde export die met die sleutel is gemaakt nooit meer worden geopend — niet door jou, niet door ons, door niemand. Daar is sterke versleuteling voor. Bewaar een kopie van je sleutelbestand op een veilige plek, en het wachtwoord waar alleen jij het kunt vinden.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSend">Stuurt het iets ergens heen?</summary>
+          <p data-i18n="txtSiteFaqSend">Nee. Het werkt alleen op je apparaat: geen account, geen telemetrie, geen crashrapporten. De Android-app heeft niet eens toestemming om internet te gebruiken. Voor een back-up in je eigen cloud maakt het één versleuteld bestand, en dat upload je zelf.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSync">Houdt het mijn computer en mijn telefoon gelijk?</summary>
+          <p data-i18n="txtSiteFaqSync">Nee, daar zou een server voor nodig zijn. Breng een versleutelde export van de ene naar de andere en voeg hem daar samen: een notitie die er al is, komt er geen tweede keer in, en er wordt niets overschreven.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqPictures">Verandert het mijn afbeeldingen?</summary>
+          <p data-i18n="txtSiteFaqPictures">Nee. Een afbeelding wordt byte voor byte bewaard, met alles wat ze meedraagt: een foto kan vertellen waar en wanneer ze is gemaakt. In de werkruimte is dat net als de rest versleuteld, maar wie de afbeelding van je krijgt, kan het lezen. Alleen een HEIC- of WebP-foto wordt omgezet in JPEG of PNG als je haar op Android toevoegt, omdat de desktop-app haar niet kan tonen.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrash">Wat als mijn computer stopt tijdens het opslaan?</summary>
+          <p data-i18n="txtSiteFaqCrash">Er gaat niets verloren van wat was opgeslagen. Elke opslag wordt stap voor stap vastgelegd voordat hij begint, zodat de volgende start hem afmaakt of terugdraait: je krijgt de versie ervoor of de versie erna, nooit een halve.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqMove">Hoe stap ik over naar een andere computer of een telefoon?</summary>
+          <p data-i18n="txtSiteFaqMove">Neem je sleutelbestand en een versleutelde export mee. Voeg het sleutelbestand toe op het andere apparaat, ontgrendel het met het wachtwoord ervan en herstel de export. Op een andere computer kun je ook een kopie van de map van de werkruimte openen.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrypten">Kan Crypten mijn werkruimte openen?</summary>
+          <p data-i18n="txtSiteFaqCrypten">Ja. Het sleutelbestand, de versleutelde bestanden en hun hashbestanden zijn Cryptens eigen formaten, dus <a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a> kan een werkruimte of een versleutelde export ontsleutelen als deze app dat ooit niet kan: je notities komen eruit als JSON, je afbeeldingen en bijlagen zoals ze waren.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqContact">Neemt iemand van Crypten Notes ooit contact met me op?</summary>
+          <p data-i18n="txtSiteFaqContact">Alleen om te antwoorden als je ons schrijft, en alleen vanaf <a href="mailto:obi.tirips@gmail.com" data-i18n-part="email">obi.tirips@gmail.com</a>. Niemand van Crypten Notes zal je ooit om je wachtwoord, je sleutels of je gegevens vragen: een bericht dat dat doet, komt niet van ons.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Contact ============================================================================================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteContactEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>Contact</p>
+        <h2 id="contact-title" data-i18n="ttlSiteContact">Schrijf <span class="accent">ons</span></h2>
+        <p class="section-lead" data-i18n="txtSiteContact">Een bug, een idee, iets dat anders zou moeten werken, of een donatie die terug moet: kies waarover je schrijft, en het bijbehorende e-mailsjabloon verschijnt ernaast — een voorbeeld om te kopiëren naar een nieuw bericht in je eigen mailprogramma.</p>
+      </header>
+      <div class="contact-grid" data-tabs="mail">
+        <div class="card tone-brand">
+          <p class="muted" data-i18n="lblSiteOnlyAddress">Ons enige adres</p>
+          <p class="contact-address"><a id="contact-address" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a></p>
+          <div class="contact-actions">
+            <button class="button button-primary copy" type="button" data-copy="#contact-address" data-copied="Het adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Adres kopiëren</span></button>
+          </div>
+          <div class="topic-picker">
+            <p class="topics-lead" data-i18n="txtSiteTopics">Waarover schrijf je? Kies er een om het e-mailsjabloon te zien.</p>
+            <!-- Each template is the desktop app's own mail form (core-desktop Contact.Topic; WebsiteTest compares them). -->
+            <div class="topics" role="tablist" aria-label="E-mailsjablonen" data-i18n-attr="aria-label=altSiteTemplates">
+              <button class="topic tone-red" type="button" role="tab" id="topic-bug" aria-controls="template-bug" aria-selected="true" data-i18n="lblContactBug"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>Een bug melden</button>
+              <button class="topic tone-gold" type="button" role="tab" id="topic-feature" aria-controls="template-feature" aria-selected="false" tabindex="-1" data-i18n="lblContactFeature"><svg class="glyph" aria-hidden="true"><use href="#g-plus"/></svg>Een functie aanvragen</button>
+              <button class="topic tone-blue" type="button" role="tab" id="topic-change" aria-controls="template-change" aria-selected="false" tabindex="-1" data-i18n="lblContactChange"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg>Een wijziging aanvragen</button>
+              <button class="topic tone-green" type="button" role="tab" id="topic-donation" aria-controls="template-donation" aria-selected="false" tabindex="-1" data-i18n="lblContactDonation"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>Verzoek om een donatie te wijzigen</button>
+            </div>
+          </div>
+        </div>
+        <div class="templates">
+          <article class="card mail-template tabpanel tone-red" role="tabpanel" id="template-bug" aria-labelledby="topic-bug" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-mailsjabloon — een voorbeeld om te kopiëren</p>
+            <h3 data-i18n="lblContactBug">Een bug melden</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">Vanaf deze pagina wordt niets verstuurd. Kopieer het adres, het onderwerp en het bericht naar een nieuwe e-mail in je eigen mailprogramma, beantwoord de vragen en verstuur hem dan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">Aan</dt><dd><code id="template-bug-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-to" data-copied="Het adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">Onderwerp</dt><dd><code id="template-bug-subject" data-i18n="lblContactSubjectBug">Crypten Notes: bugmelding</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-subject" data-copied="Het onderwerp is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">Bericht</dt><dd><pre id="template-bug-body"><span data-i18n="txtContactFormBug">Wat er gebeurde:
+
+
+Wat je verwachtte dat er zou gebeuren:
+
+
+Stappen om het opnieuw te laten gebeuren:
+1.</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Je versie van Crypten Notes en je systeem (‘Over’ toont de versie):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-bug-body" data-copied="Het bericht is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Bericht kopiëren</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-gold" role="tabpanel" id="template-feature" aria-labelledby="topic-feature" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-mailsjabloon — een voorbeeld om te kopiëren</p>
+            <h3 data-i18n="lblContactFeature">Een functie aanvragen</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">Vanaf deze pagina wordt niets verstuurd. Kopieer het adres, het onderwerp en het bericht naar een nieuwe e-mail in je eigen mailprogramma, beantwoord de vragen en verstuur hem dan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">Aan</dt><dd><code id="template-feature-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-to" data-copied="Het adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">Onderwerp</dt><dd><code id="template-feature-subject" data-i18n="lblContactSubjectFeature">Crypten Notes: functieverzoek</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-subject" data-copied="Het onderwerp is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">Bericht</dt><dd><pre id="template-feature-body"><span data-i18n="txtContactFormFeature">De functie die je zou willen:
+
+
+Waarmee die je zou helpen:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Je versie van Crypten Notes en je systeem (‘Over’ toont de versie):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-feature-body" data-copied="Het bericht is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Bericht kopiëren</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-blue" role="tabpanel" id="template-change" aria-labelledby="topic-change" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-mailsjabloon — een voorbeeld om te kopiëren</p>
+            <h3 data-i18n="lblContactChange">Een wijziging aanvragen</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">Vanaf deze pagina wordt niets verstuurd. Kopieer het adres, het onderwerp en het bericht naar een nieuwe e-mail in je eigen mailprogramma, beantwoord de vragen en verstuur hem dan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">Aan</dt><dd><code id="template-change-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-change-to" data-copied="Het adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">Onderwerp</dt><dd><code id="template-change-subject" data-i18n="lblContactSubjectChange">Crypten Notes: wijzigingsverzoek</code><button class="button button-ghost copy" type="button" data-copy="#template-change-subject" data-copied="Het onderwerp is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">Bericht</dt><dd><pre id="template-change-body"><span data-i18n="txtContactFormChange">Wat er anders zou moeten werken:
+
+
+Hoe het nu werkt, en waarom dat een probleem is:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Je versie van Crypten Notes en je systeem (‘Over’ toont de versie):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-change-body" data-copied="Het bericht is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Bericht kopiëren</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-green" role="tabpanel" id="template-donation" aria-labelledby="topic-donation" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-mailsjabloon — een voorbeeld om te kopiëren</p>
+            <h3 data-i18n="lblContactDonation">Verzoek om een donatie te wijzigen</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">Vanaf deze pagina wordt niets verstuurd. Kopieer het adres, het onderwerp en het bericht naar een nieuwe e-mail in je eigen mailprogramma, beantwoord de vragen en verstuur hem dan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">Aan</dt><dd><code id="template-donation-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-to" data-copied="Het adres is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">Onderwerp</dt><dd><code id="template-donation-subject" data-i18n="lblContactSubjectDonation">Crypten Notes: verzoek om een donatie te wijzigen</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-subject" data-copied="Het onderwerp is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiëren</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">Bericht</dt><dd><pre id="template-donation-body"><span data-i18n="txtContactFormDonation">De transactie-id van de donatie:
+
+
+Het walletadres waarvandaan je haar stuurde:
+
+
+De cryptovaluta, en het netwerk waarover je haar stuurde:
+
+
+De dag waarop je haar stuurde:
+
+
+Wat er misging, en wat je zou willen - alles terug, of het deel dat je niet wilde geven:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Je versie van Crypten Notes en je systeem (‘Over’ toont de versie):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-donation-body" data-copied="Het bericht is gekopieerd." hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Bericht kopiëren</span></button></dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <aside class="warning contact-warning" aria-labelledby="contact-warning-title">
+        <h3 id="contact-warning-title" data-i18n="ttlSiteBeforeWrite"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>Voordat je schrijft — of antwoordt</h3>
+        <p data-i18n="txtSiteBeforeWrite">We zullen nooit om je wachtwoord, je sleutels of je gegevens vragen. Schrijf alleen naar het adres op deze pagina, en controleer altijd van wie een bericht echt komt voordat je het beantwoordt, de links opent of downloadt wat het meestuurt.</p>
+        <p class="muted" data-i18n="txtSiteMistake">Voor een per ongeluk verstuurde donatie lees je eerst <a href="#donate" data-i18n-part="rules" data-i18n="lnkSiteRules">de regels</a>: daarin staat wat je ons moet sturen.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-grid">
+    <div>
+      <p data-i18n="txtSiteFooter"><strong data-i18n-part="name">Crypten Notes</strong> <span data-i18n-part="version" data-version>0.0.1</span>, gemaakt door Obi Tirips, die ook <a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a> en <a href="https://obi-tirips.github.io/crypten-wallet-organizer/" rel="noopener noreferrer" data-i18n-part="organizer">Crypten Wallet Organizer</a> maakt.</p>
+      <p data-i18n="txtSiteFooterNothing">Deze pagina laadt niets van ergens anders: geen cookies, geen trackers, geen analyses, geen lettertypen of scripts van andere sites.</p>
+    </div>
+    <ul>
+      <li><a href="privacy.html" data-i18n="lnkSitePrivacy">Gebruikersovereenkomst en privacybeleid</a></li>
+      <li><a href="https://github.com/obi-tirips/crypten-notes/releases" rel="noopener noreferrer" data-i18n="lnkSiteReleases">Uitgaven op GitHub</a></li>
+      <li><a href="#home" data-i18n="lnkSiteTop">Terug naar boven</a></li>
+    </ul>
+  </div>
+</footer>
+
+<p class="toast" data-toast role="status" aria-live="polite" data-say-copied="Gekopieerd." data-say-copied-label="Gekopieerd" data-say-refused="Je browser liet de pagina het niet kopiëren: selecteer de tekst en kopieer hem zelf." data-say-example="Nog niet uit: de eerste uitgave van Crypten Notes moet nog komen. Dan werkt deze link." data-i18n-attr="data-say-copied=msgSiteCopied;data-say-copied-label=lblSiteCopied;data-say-refused=errSiteCopyRefused;data-say-example=msgSiteExampleLink"></p>
+<script src="../js/qr.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="ja-JP" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Everything comes from this site's own files: no scripts, styles, fonts or pictures from anyone else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="ttlSitePage">Crypten Notes：ノートと画像を、あなた自身のデバイスで暗号化</title>
+  <meta name="description" content="Crypten Notes は、ノートと画像を、あなた自身のコンピューターやスマートフォン上の 1 つの暗号化ワークスペースにオフラインで保管します。Windows、Linux、Android に対応。無料で、アカウントも広告もありません。" data-i18n-attr="content=txtSiteDescription">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#050b1f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#e9f0fc" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Crypten Notes">
+  <meta property="og:description" content="ノートと画像を、ひとつの暗号化ワークスペースに：オフライン、保存のたびに検証、無料。" data-i18n-attr="content=txtSiteShareDescription">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../img/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="../img/logo-192.png">
+  <link rel="stylesheet" href="../css/site.css">
+  <!-- alternates:start (this page in every language: written by WebsitePages, docs/LANGUAGES.md) -->
+  <link rel="alternate" hreflang="ar" href="https://obi-tirips.github.io/crypten-notes/ar/">
+  <link rel="alternate" hreflang="bn-BD" href="https://obi-tirips.github.io/crypten-notes/bn-BD/">
+  <link rel="alternate" hreflang="zh-CN" href="https://obi-tirips.github.io/crypten-notes/zh-CN/">
+  <link rel="alternate" hreflang="nl-NL" href="https://obi-tirips.github.io/crypten-notes/nl-NL/">
+  <link rel="alternate" hreflang="en-US" href="https://obi-tirips.github.io/crypten-notes/">
+  <link rel="alternate" hreflang="fi-FI" href="https://obi-tirips.github.io/crypten-notes/fi-FI/">
+  <link rel="alternate" hreflang="fr-FR" href="https://obi-tirips.github.io/crypten-notes/fr-FR/">
+  <link rel="alternate" hreflang="de-DE" href="https://obi-tirips.github.io/crypten-notes/de-DE/">
+  <link rel="alternate" hreflang="el-GR" href="https://obi-tirips.github.io/crypten-notes/el-GR/">
+  <link rel="alternate" hreflang="hi-IN" href="https://obi-tirips.github.io/crypten-notes/hi-IN/">
+  <link rel="alternate" hreflang="hu-HU" href="https://obi-tirips.github.io/crypten-notes/hu-HU/">
+  <link rel="alternate" hreflang="id-ID" href="https://obi-tirips.github.io/crypten-notes/id-ID/">
+  <link rel="alternate" hreflang="it-IT" href="https://obi-tirips.github.io/crypten-notes/it-IT/">
+  <link rel="alternate" hreflang="ja-JP" href="https://obi-tirips.github.io/crypten-notes/ja-JP/">
+  <link rel="alternate" hreflang="ko-KR" href="https://obi-tirips.github.io/crypten-notes/ko-KR/">
+  <link rel="alternate" hreflang="ar-LB" href="https://obi-tirips.github.io/crypten-notes/ar-LB/">
+  <link rel="alternate" hreflang="nb-NO" href="https://obi-tirips.github.io/crypten-notes/nb-NO/">
+  <link rel="alternate" hreflang="pl-PL" href="https://obi-tirips.github.io/crypten-notes/pl-PL/">
+  <link rel="alternate" hreflang="pt-BR" href="https://obi-tirips.github.io/crypten-notes/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://obi-tirips.github.io/crypten-notes/pt-PT/">
+  <link rel="alternate" hreflang="ro-RO" href="https://obi-tirips.github.io/crypten-notes/ro-RO/">
+  <link rel="alternate" hreflang="ru-RU" href="https://obi-tirips.github.io/crypten-notes/ru-RU/">
+  <link rel="alternate" hreflang="es-ES" href="https://obi-tirips.github.io/crypten-notes/es-ES/">
+  <link rel="alternate" hreflang="sv-SE" href="https://obi-tirips.github.io/crypten-notes/sv-SE/">
+  <link rel="alternate" hreflang="th-TH" href="https://obi-tirips.github.io/crypten-notes/th-TH/">
+  <link rel="alternate" hreflang="tr-TR" href="https://obi-tirips.github.io/crypten-notes/tr-TR/">
+  <link rel="alternate" hreflang="ur-PK" href="https://obi-tirips.github.io/crypten-notes/ur-PK/">
+  <link rel="alternate" hreflang="vi-VN" href="https://obi-tirips.github.io/crypten-notes/vi-VN/">
+  <link rel="alternate" hreflang="x-default" href="https://obi-tirips.github.io/crypten-notes/">
+  <!-- alternates:end -->
+  <script src="../js/language.js"></script>
+</head>
+<body>
+<!-- Line icons: the desktop app's own Glyph.java paths on its 24 x 24 grid; download, menu, monitor and phone are the
+     website's, drawn the same way. -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="g-shield-lock" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M10 11.3 H14 A0.9 0.9 0 0 1 14.9 12.2 V14.9 A0.9 0.9 0 0 1 14 15.8 H10 A0.9 0.9 0 0 1 9.1 14.9 V12.2 A0.9 0.9 0 0 1 10 11.3 Z M10.4 11.3 V9.9 A1.6 1.6 0 0 1 13.6 9.9 V11.3 M12 13.55 h0.01"/></symbol>
+  <symbol id="g-shield-check" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M8.9 12.1 L11.1 14.3 L15.3 10"/></symbol>
+  <symbol id="g-layers" viewBox="0 0 24 24"><path d="M12 3.6 L20.4 8 L12 12.4 L3.6 8 Z M3.6 12 L12 16.4 L20.4 12 M3.6 16 L12 20.4 L20.4 16"/></symbol>
+  <symbol id="g-key" viewBox="0 0 24 24"><path d="M11.4 16.3 A3.7 3.7 0 1 1 4 16.3 A3.7 3.7 0 1 1 11.4 16.3 Z M10.3 13.7 L19.6 4.4 M16.3 7.7 L18.6 10 M14 10 L15.8 11.8"/></symbol>
+  <symbol id="g-padlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.6 8 V10.6 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-password" viewBox="0 0 24 24"><path d="M6.6 10.4 H17.4 A2.2 2.2 0 0 1 19.6 12.6 V18 A2.2 2.2 0 0 1 17.4 20.2 H6.6 A2.2 2.2 0 0 1 4.4 18 V12.6 A2.2 2.2 0 0 1 6.6 10.4 Z M8.2 10.4 V7.8 A3.8 3.8 0 0 1 15.8 7.8 V10.4 M8.7 15.3 h0.01 M12 15.3 h0.01 M15.3 15.3 h0.01"/></symbol>
+  <symbol id="g-info" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 11 V16.6 M12 7.9 h0.01"/></symbol>
+  <symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13.3 2.7 L5.7 13.4 H11.6 L10.7 21.3 L18.3 10.6 H12.4 Z"/></symbol>
+  <symbol id="g-arrow-up" viewBox="0 0 24 24"><path d="M12 19.4 V4.8 M6.4 10.4 L12 4.8 L17.6 10.4"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="M5 12.7 L9.7 17.4 L19.1 7.3"/></symbol>
+  <symbol id="g-warning" viewBox="0 0 24 24"><path d="M12 3.8 L20.8 19.6 H3.2 Z M12 9.8 V14 M12 16.9 h0.01"/></symbol>
+  <symbol id="g-refresh" viewBox="0 0 24 24"><path d="M19.3 13.6 A7.4 7.4 0 1 1 17.7 7.3 L19.6 8.2 M19.6 3.6 V8.2 H15"/></symbol>
+  <symbol id="g-swap" viewBox="0 0 24 24"><path d="M5 8.4 H18.6 M15.2 5 L18.6 8.4 L15.2 11.8 M19 15.6 H5.4 M8.8 12.2 L5.4 15.6 L8.8 19"/></symbol>
+  <symbol id="g-heart" viewBox="0 0 24 24"><path d="M12 20 C8.6 17.7 3.6 14.1 3.6 9.4 A4.4 4.4 0 0 1 12 7.5 A4.4 4.4 0 0 1 20.4 9.4 C20.4 14.1 15.4 17.7 12 20 Z"/></symbol>
+  <symbol id="g-globe" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M3 12 H21 M12 3 A13 13 0 0 0 12 21 A13 13 0 0 0 12 3"/></symbol>
+  <symbol id="g-sun" viewBox="0 0 24 24"><path d="M15.8 12 A3.8 3.8 0 1 1 8.2 12 A3.8 3.8 0 1 1 15.8 12 Z M18.6 12 L21.1 12 M16.67 16.67 L18.43 18.43 M12 18.6 L12 21.1 M7.33 16.67 L5.57 18.43 M5.4 12 L2.9 12 M7.33 7.33 L5.57 5.57 M12 5.4 L12 2.9 M16.67 7.33 L18.43 5.57"/></symbol>
+  <symbol id="g-moon" viewBox="0 0 24 24"><path d="M19.4 14.7 A8 8 0 1 1 9.3 4.6 A6.3 6.3 0 0 0 19.4 14.7 Z"/></symbol>
+  <symbol id="g-copy" viewBox="0 0 24 24"><path d="M10.2 8.4 H18.2 A1.8 1.8 0 0 1 20 10.2 V18.2 A1.8 1.8 0 0 1 18.2 20 H10.2 A1.8 1.8 0 0 1 8.4 18.2 V10.2 A1.8 1.8 0 0 1 10.2 8.4 Z M15.6 8.4 V5.8 A1.8 1.8 0 0 0 13.8 4 H5.8 A1.8 1.8 0 0 0 4 5.8 V13.8 A1.8 1.8 0 0 0 5.8 15.6 H8.4"/></symbol>
+  <symbol id="g-clock" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 7.2 V12 L15.4 14.2"/></symbol>
+  <symbol id="g-edit" viewBox="0 0 24 24"><path d="M4.6 19.4 L5.4 15.6 L15.6 5.4 A1.8 1.8 0 0 1 18.2 5.4 L18.6 5.8 A1.8 1.8 0 0 1 18.6 8.4 L8.4 18.6 Z M13.8 7.2 L16.8 10.2"/></symbol>
+  <symbol id="g-picture" viewBox="0 0 24 24"><path d="M5.6 5 H18.4 A2 2 0 0 1 20.4 7 V17 A2 2 0 0 1 18.4 19 H5.6 A2 2 0 0 1 3.6 17 V7 A2 2 0 0 1 5.6 5 Z M10.3 9.8 A1.7 1.7 0 1 1 6.9 9.8 A1.7 1.7 0 1 1 10.3 9.8 Z M4 17.2 L9.6 12.6 L13 15.6 L16.2 12.4 L20 16"/></symbol>
+  <symbol id="g-folder" viewBox="0 0 24 24"><path d="M3.4 7.2 A1.8 1.8 0 0 1 5.2 5.4 H9.4 L11.4 7.6 H18.8 A1.8 1.8 0 0 1 20.6 9.4 V17.6 A1.8 1.8 0 0 1 18.8 19.4 H5.2 A1.8 1.8 0 0 1 3.4 17.6 Z"/></symbol>
+  <symbol id="g-search" viewBox="0 0 24 24"><path d="M16.8 10.6 A6.2 6.2 0 1 1 4.4 10.6 A6.2 6.2 0 1 1 16.8 10.6 Z M15.2 15.2 L20 20"/></symbol>
+  <symbol id="g-trash" viewBox="0 0 24 24"><path d="M4.6 6.8 H19.4 M9.6 6.8 V4.8 A0.8 0.8 0 0 1 10.4 4 H13.6 A0.8 0.8 0 0 1 14.4 4.8 V6.8 M6.6 6.8 L7.4 19.1 A1.4 1.4 0 0 0 8.8 20.4 H15.2 A1.4 1.4 0 0 0 16.6 19.1 L17.4 6.8 M10.2 10.6 V16.6 M13.8 10.6 V16.6"/></symbol>
+  <symbol id="g-file" viewBox="0 0 24 24"><path d="M14 3.2 H7.3 A1.8 1.8 0 0 0 5.5 5 V19 A1.8 1.8 0 0 0 7.3 20.8 H16.7 A1.8 1.8 0 0 0 18.5 19 V7.7 Z M14 3.2 V7.7 H18.5 M8.6 11.8 H15.4 M8.6 15.2 H13.2"/></symbol>
+  <symbol id="g-plus" viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></symbol>
+  <symbol id="g-download" viewBox="0 0 24 24"><path d="M12 4.2 V15.4 M6.8 10.2 L12 15.4 L17.2 10.2 M5 19.6 H19"/></symbol>
+  <symbol id="g-menu" viewBox="0 0 24 24"><path d="M4.4 7 H19.6 M4.4 12 H19.6 M4.4 17 H19.6"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M5.4 5.6 H18.6 A2 2 0 0 1 20.6 7.6 V16.4 A2 2 0 0 1 18.6 18.4 H5.4 A2 2 0 0 1 3.4 16.4 V7.6 A2 2 0 0 1 5.4 5.6 Z M4.2 7.4 L12 12.8 L19.8 7.4"/></symbol>
+  <symbol id="g-monitor" viewBox="0 0 24 24"><path d="M4.8 4.4 H19.2 A1.8 1.8 0 0 1 21 6.2 V14.6 A1.8 1.8 0 0 1 19.2 16.4 H4.8 A1.8 1.8 0 0 1 3 14.6 V6.2 A1.8 1.8 0 0 1 4.8 4.4 Z M8.6 20 H15.4 M12 16.4 V20"/></symbol>
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M9 2.8 H15 A2 2 0 0 1 17 4.8 V19.2 A2 2 0 0 1 15 21.2 H9 A2 2 0 0 1 7 19.2 V4.8 A2 2 0 0 1 9 2.8 Z M10.6 18.2 H13.4"/></symbol>
+</svg>
+<canvas class="backdrop" aria-hidden="true"></canvas>
+<a class="skip" href="#main" data-i18n="lnkSiteSkip">本文へ移動</a>
+
+<header class="bar">
+  <div class="container bar-inner">
+    <a class="brand" href="#home" aria-label="Crypten Notes、ページの先頭へ" data-i18n-attr="aria-label=altSiteBrand">
+      <img class="brand-mark" src="../img/logo-192.png" width="40" height="40" alt="">
+      <span class="brand-name"><b>Crypten</b><span>Notes</span></span>
+    </a>
+    <button class="button button-ghost menu-button" type="button" data-menu-button aria-controls="site-nav" aria-expanded="false" hidden data-i18n="btnSiteMenu"><svg class="glyph" aria-hidden="true"><use href="#g-menu"/></svg>メニュー</button>
+    <nav class="nav" id="site-nav" aria-label="セクション" data-i18n-attr="aria-label=altSiteSections">
+      <ul>
+        <li><a href="#about" data-i18n="mnuSiteAbout">概要</a></li>
+        <li><a href="#features" data-i18n="mnuSiteFeatures">機能</a></li>
+        <li><a href="#security" data-i18n="mnuSiteSecurity">セキュリティ</a></li>
+        <li><a href="#download" data-i18n="mnuSiteDownload">ダウンロード</a></li>
+        <li><a href="#donate" data-i18n="mnuSiteDonate">寄付</a></li>
+        <li><a href="#contact" data-i18n="mnuSiteContact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <!-- languages:start (the language menu, at the bar's end: written by WebsitePages, docs/LANGUAGES.md) -->
+    <details class="language-menu" data-language-menu>
+      <summary class="icon-button language-toggle" aria-label="言語" title="言語">
+        <svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg><span class="language-code">ja-JP</span>
+      </summary>
+      <ul class="language-list">
+        <li><a dir="ltr" href="../ar/" hreflang="ar" data-language="ar">Arabic ar - <span lang="ar">العربية</span> ar</a></li>
+        <li><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" data-language="bn-BD">Bengali bn-BD - <span lang="bn-BD">বাংলা</span> bn-BD</a></li>
+        <li><a dir="ltr" href="../zh-CN/" hreflang="zh-CN" data-language="zh-CN">Chinese zh-CN - <span lang="zh-CN">简体中文</span> zh-CN</a></li>
+        <li><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" data-language="nl-NL">Dutch nl-NL - <span lang="nl-NL">Nederlands</span> nl-NL</a></li>
+        <li><a dir="ltr" href="../en-US/" hreflang="en-US" data-language="en-US">English en-US - <span lang="en-US">English</span> en-US</a></li>
+        <li><a dir="ltr" href="../fi-FI/" hreflang="fi-FI" data-language="fi-FI">Finnish fi-FI - <span lang="fi-FI">Suomi</span> fi-FI</a></li>
+        <li><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" data-language="fr-FR">French fr-FR - <span lang="fr-FR">Français</span> fr-FR</a></li>
+        <li><a dir="ltr" href="../de-DE/" hreflang="de-DE" data-language="de-DE">German de-DE - <span lang="de-DE">Deutsch</span> de-DE</a></li>
+        <li><a dir="ltr" href="../el-GR/" hreflang="el-GR" data-language="el-GR">Greek el-GR - <span lang="el-GR">Ελληνικά</span> el-GR</a></li>
+        <li><a dir="ltr" href="../hi-IN/" hreflang="hi-IN" data-language="hi-IN">Hindi hi-IN - <span lang="hi-IN">हिन्दी</span> hi-IN</a></li>
+        <li><a dir="ltr" href="../hu-HU/" hreflang="hu-HU" data-language="hu-HU">Hungarian hu-HU - <span lang="hu-HU">Magyar</span> hu-HU</a></li>
+        <li><a dir="ltr" href="../id-ID/" hreflang="id-ID" data-language="id-ID">Indonesian id-ID - <span lang="id-ID">Bahasa Indonesia</span> id-ID</a></li>
+        <li><a dir="ltr" href="../it-IT/" hreflang="it-IT" data-language="it-IT">Italian it-IT - <span lang="it-IT">Italiano</span> it-IT</a></li>
+        <li><a dir="ltr" href="../ja-JP/" hreflang="ja-JP" data-language="ja-JP" aria-current="true">Japanese ja-JP - <span lang="ja-JP">日本語</span> ja-JP</a></li>
+        <li><a dir="ltr" href="../ko-KR/" hreflang="ko-KR" data-language="ko-KR">Korean ko-KR - <span lang="ko-KR">한국어</span> ko-KR</a></li>
+        <li><a dir="ltr" href="../ar-LB/" hreflang="ar-LB" data-language="ar-LB">Lebanese ar-LB - <span lang="ar-LB">اللبنانية</span> ar-LB</a></li>
+        <li><a dir="ltr" href="../nb-NO/" hreflang="nb-NO" data-language="nb-NO">Norwegian nb-NO - <span lang="nb-NO">Norsk bokmål</span> nb-NO</a></li>
+        <li><a dir="ltr" href="../pl-PL/" hreflang="pl-PL" data-language="pl-PL">Polish pl-PL - <span lang="pl-PL">Polski</span> pl-PL</a></li>
+        <li><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" data-language="pt-BR">Portuguese pt-BR - <span lang="pt-BR">Português</span> pt-BR</a></li>
+        <li><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" data-language="pt-PT">Portuguese pt-PT - <span lang="pt-PT">Português</span> pt-PT</a></li>
+        <li><a dir="ltr" href="../ro-RO/" hreflang="ro-RO" data-language="ro-RO">Romanian ro-RO - <span lang="ro-RO">Română</span> ro-RO</a></li>
+        <li><a dir="ltr" href="../ru-RU/" hreflang="ru-RU" data-language="ru-RU">Russian ru-RU - <span lang="ru-RU">Русский</span> ru-RU</a></li>
+        <li><a dir="ltr" href="../es-ES/" hreflang="es-ES" data-language="es-ES">Spanish es-ES - <span lang="es-ES">Español</span> es-ES</a></li>
+        <li><a dir="ltr" href="../sv-SE/" hreflang="sv-SE" data-language="sv-SE">Swedish sv-SE - <span lang="sv-SE">Svenska</span> sv-SE</a></li>
+        <li><a dir="ltr" href="../th-TH/" hreflang="th-TH" data-language="th-TH">Thai th-TH - <span lang="th-TH">ไทย</span> th-TH</a></li>
+        <li><a dir="ltr" href="../tr-TR/" hreflang="tr-TR" data-language="tr-TR">Turkish tr-TR - <span lang="tr-TR">Türkçe</span> tr-TR</a></li>
+        <li><a dir="ltr" href="../ur-PK/" hreflang="ur-PK" data-language="ur-PK">Urdu ur-PK - <span lang="ur-PK">اردو</span> ur-PK</a></li>
+        <li><a dir="ltr" href="../vi-VN/" hreflang="vi-VN" data-language="vi-VN">Vietnamese vi-VN - <span lang="vi-VN">Tiếng Việt</span> vi-VN</a></li>
+      </ul>
+    </details>
+    <!-- languages:end -->
+    <button class="theme-toggle" type="button" aria-label="ライトテーマに切り替える" title="ライトテーマに切り替える" data-label-light="ライトテーマに切り替える" data-label-dark="ダークテーマに切り替える" data-i18n-attr="aria-label=altSiteThemeLight;title=altSiteThemeLight;data-label-light=altSiteThemeLight;data-label-dark=altSiteThemeDark" data-theme-toggle hidden><svg class="glyph icon-sun" aria-hidden="true"><use href="#g-sun"/></svg><svg class="glyph icon-moon" aria-hidden="true"><use href="#g-moon"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==== Home =============================================================================================== -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow tone-green" data-i18n="lblSiteHeroEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>オフライン · 暗号化 · 無料</p>
+          <h1 id="hero-title" data-i18n="ttlSiteHero">あなたのノートと画像を、あなた<span class="accent">だけ</span>のものに</h1>
+          <p class="hero-lead" data-i18n="txtSiteHeroLead">Crypten Notes は、あなたが書いたものを、フォルダーや画像とともに 1 つのワークスペースに保管し、鍵ファイルとそのパスワードを使って AES-256-GCM で暗号化します。場所はあなた自身のコンピューターかスマートフォンです。オンラインになることは決してありません。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#download" data-i18n="btnSiteDownload"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>ダウンロード</a>
+            <a class="button button-secondary" href="#security" data-i18n="btnSiteHowSafe"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg>安全に守るしくみ</a>
+          </div>
+          <p class="hero-note" data-i18n="txtSiteHeroNote">バージョン <span data-i18n-part="version" data-version>0.0.1</span> · Windows と Linux · Android は準備中 · <a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a> の作者が作りました</p>
+        </div>
+        <figure class="shot">
+          <img src="../img/notes.webp" width="1440" height="900" alt="デスクトップアプリのノート：左にフォルダーとノートがカードで並び、その横に見出し、ToDo リスト、描かれた画像のあるノートが開いています。" decoding="async" data-i18n-attr="alt=altSiteNotesShot">
+          <figcaption data-i18n="txtSiteNotesShot">デスクトップアプリのノート。内容は架空のものです。</figcaption>
+        </figure>
+      </div>
+
+      <div class="tiles">
+        <div class="tile tone-green"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg><b data-i18n="lblSiteTileEncrypted">暗号化済み</b><span data-i18n="txtSiteTileEncrypted">AES-256-GCM、鍵ファイルとパスワード</span></div>
+        <div class="tile tone-gold"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg><b data-i18n="lblSiteTileNotes">ノートと画像</b><span data-i18n="txtSiteTileNotes">見出し、リスト、ToDo、写真</span></div>
+        <div class="tile tone-blue"><svg class="glyph" aria-hidden="true"><use href="#g-folder"/></svg><b data-i18n="lblSiteTileFolders">フォルダーと色</b><span data-i18n="txtSiteTileFolders">入れ子にでき、色が付き、並び順も自由</span></div>
+        <div class="tile tone-purple"><svg class="glyph" aria-hidden="true"><use href="#g-clock"/></svg><b data-i18n="lblSiteTileVersions">以前のバージョン</b><span data-i18n="txtSiteTileVersions">書いている間も残され、いつでも復元できます</span></div>
+        <div class="tile tone-slate"><svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg><b data-i18n="lblSiteTileExport">エクスポート</b><span data-i18n="txtSiteTileExport">すべてを 1 つのファイルに、標準で暗号化</span></div>
+      </div>
+
+      <p class="strip"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span>AES-256-GCM</span><span data-i18n="lblSiteStripVerified">保存のたびに SHA3-512</span><span data-i18n="lblSiteStripVersions">以前のバージョンも保管</span><span data-i18n="lblSiteStripOffline">インターネット不要</span><span data-i18n="lblSiteStripSystems">Windows、Linux、Android</span></p>
+    </div>
+  </section>
+
+  <!-- ==== What it is ========================================================================================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteAboutEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>概要</p>
+        <h2 id="about-title" data-i18n="ttlSiteAbout"><span class="accent">書き留めたもの</span>のための金庫</h2>
+        <p class="section-lead" data-i18n="txtSiteAbout">ノートには、やがてあらゆるものが集まります。計画や悩み、医師からの手紙、パスポートの写真。Crypten Notes は、それらに、あなた自身のデバイス上の、暗号化され、検証され、クラッシュにも強い 1 つの場所を用意します。Crypten の作者が、Crypten のエンジンの上に作りました。</p>
+      </header>
+      <div class="cards cards-2">
+        <article class="card tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg></span>
+          <h3 data-i18n="ttlSiteKeeps">保管するもの</h3>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsNotes">ノート：見出し、箇条書き、番号付きリスト、ToDo、そして太字、斜体、下線、取り消し線、ハイライトの文字。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsPictures">ノートの中の画像：1 枚 50 MiB まで、追加したときのまま 1 バイトも変えずに。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsFolders">フォルダーの中のフォルダー、10 色、そしてあなたが決めた並び順。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg><span data-i18n="txtSiteKeepsVersions">ワークスペース全体の以前のバージョンと、削除したノートを 30 日間残すゴミ箱。</span></li>
+          </ul>
+        </article>
+        <article class="card tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSiteNever">決してしないこと</h3>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverOnline">インターネットには決して接続しません：何もどこにも送らず、何もオンラインで確認しません。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverSyncs">デバイスの間で同期しません。ノートが別のデバイスに移るのは、暗号化されたエクスポートか、ご自身のクラウドのバックアップで、あなたが持っていくときだけです。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverReadable">作業中に読めるコピーを残すことは決してありません：一時ファイルも、プレビューも、検索インデックスもありません。ほかの人が読めるのは、あなたが求めたものだけです：暗号化なしのエクスポートか、別の場所に保存した、または別のアプリで開いた添付ファイルです。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg><span data-i18n="txtSiteNeverRecovers">失くした鍵ファイルやパスワードは復元できません — 誰にもできません。</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Features ============================================================================================ -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-gold" data-i18n="lblSiteFeaturesEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg>機能</p>
+        <h2 id="features-title" data-i18n="ttlSiteFeatures">すべてを、あるべき<span class="accent">場所</span>に</h2>
+        <p class="section-lead" data-i18n="txtSiteFeatures">コンピューターでもスマートフォンでも、同じ鍵ファイルと同じパスワードを使う、同じアプリです。書いたものは、書いている間に保存されます。</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card feature tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureWrite">書く</h3>
+          <p data-i18n="txtSiteFeatureWrite">見出し、箇条書き、番号付きリスト、チェックできる ToDo、そして太字、斜体、下線、取り消し線、ハイライトの文字。1 つのノートには 100 万文字まで入り、入力したものは少しあとに保存されます。</p>
+        </article>
+        <article class="card feature tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-picture"/></svg></span>
+          <h3 data-i18n="ttlSiteFeaturePictures">画像を追加</h3>
+          <p data-i18n="txtSiteFeaturePictures">ファイルから、ノートへのドロップで、またはクリップボードから。スマートフォンではギャラリーから。画像は行の間に入り、クリックすると大きく表示されます。</p>
+        </article>
+        <article class="card feature tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-folder"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureFolders">フォルダーと色</h3>
+          <p data-i18n="txtSiteFeatureFolders">フォルダーの中にフォルダーを、10 階層まで入れられます。それぞれに色を付けられ、ドラッグして好きな順に並べられます。</p>
+        </article>
+        <article class="card feature tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-search"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureSearch">検索と絞り込み</h3>
+          <p data-i18n="txtSiteFeatureSearch">タイトルや本文のどんな言葉でもノートを見つけられます。大文字と小文字やアクセント記号の違いは問いません。リストは、フォルダー、色、お気に入り、画像や添付ファイルのあるノート、未完了の ToDo があるノートに絞り込めます。</p>
+        </article>
+        <article class="card feature tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-clock"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureVersions">以前のバージョンも保管</h3>
+          <p data-i18n="txtSiteFeatureVersions">書いている間、アプリは以前のバージョンを最大で 10 分に 1 つ、50 個まで残し、元に戻せない操作の前には必ず 1 つ残します。どれでも復元できます。</p>
+        </article>
+        <article class="card feature tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-trash"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureTrash">考え直す時間のあるゴミ箱</h3>
+          <p data-i18n="txtSiteFeatureTrash">削除したノートは 30 日間ゴミ箱に残ります。削除したフォルダーのノートも同じです。取り出すことも、完全に削除することも、ゴミ箱を空にすることもできます。</p>
+        </article>
+        <article class="card feature tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureClipboard">コピーしたら、忘れる</h3>
+          <p data-i18n="txtSiteFeatureClipboard">コピーしたものは、選んだ時間のあとにクリップボードから消去されます — 変更しなければ <span data-i18n-part="seconds">60</span> 秒、コンピューターでも Android でも — 。その間、アプリが残り時間を表示します。</p>
+        </article>
+        <article class="card feature tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureExport">エクスポート、インポート、自分のクラウド</h3>
+          <p data-i18n="txtSiteFeatureExport">エクスポートにはすべてのノート、画像、添付ファイルが入ります。あなたの鍵で暗号化するか、警告のあとに読める形で作ります。「インポート」では、新しいワークスペースとして復元するか、今あるワークスペースに統合できます。「マイクラウドにバックアップ」では、ご自身のクラウド用に暗号化ファイルを 1 つ作ります。</p>
+        </article>
+        <article class="card feature tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureSecurity">ワークスペースのセキュリティ</h3>
+          <p data-i18n="txtSiteFeatureSecurity">ワークスペースごとに有効な鍵は 1 つ。そのパスワードを変えることも、ワークスペース全体を — すべての画像と添付ファイル、残してあるすべてのバージョンごと — 新しい鍵で順を追って再暗号化することもでき、最後にすべてのファイルが検証されます。</p>
+        </article>
+        <article class="card feature tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureLock">アプリロック</h3>
+          <p data-i18n="txtSiteFeatureLock">アプリ専用の PIN、パスワード、またはパターン。起動のたびと、アプリが自動でロックされたあとに、鍵のパスワードとは別に求められます。</p>
+        </article>
+        <article class="card feature tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureAndroid">Android：指紋、顔、PIN</h3>
+          <p data-i18n="txtSiteFeatureAndroid">Android が強力と評価する場合は指紋や顔で、または PIN でロック解除できます — PIN を 5 回間違えると PIN は削除されます。アプリの画面はスクリーンショットにも最近使ったアプリにも表示されません。</p>
+        </article>
+        <article class="card feature tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg></span>
+          <h3 data-i18n="ttlSiteFeatureDesktop">Windows と Linux</h3>
+          <p data-i18n="txtSiteFeatureDesktop">Windows ではインストーラー、ポータブル版フォルダー、ランチャー、単体の jar、Linux では jar。ワークスペースは 5 分間操作がないと自動でロックされます（時間は変更できます）。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Security ============================================================================================ -->
+  <section class="section" id="security" aria-labelledby="security-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-green" data-i18n="lblSiteSecurityEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg>セキュリティ</p>
+        <h2 id="security-title" data-i18n="ttlSiteSecurity">何も<span class="accent">失わない</span>ように作られています</h2>
+        <p class="section-lead" data-i18n="txtSiteSecurity">その下で動くエンジンは Crypten のものです：同じ鍵ファイル、同じ暗号化コンテナー、同じジャーナル、同じクラッシュテスト。その上にあなたのノートがあります。</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card tone-green">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityKey">鍵ファイルとパスワード</h3>
+          <p data-i18n="txtSiteSecurityKey">鍵ファイルはアプリが作ります。パスワードはあなたが決め、書き留め、確認のためにもう一度入力します。両方がなければ、どのワークスペースも暗号化されたエクスポートも開けません — 誰であっても。</p>
+        </article>
+        <article class="card tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3>AES-256-GCM</h3>
+          <p data-i18n="txtSiteSecurityAes">文章はすべて 1 つの暗号化ファイルに、画像と添付ファイルはそれぞれ別の暗号化ファイルに入ります。どのファイルも認証付きの 1 MiB 単位のセグメントで封印されます。鍵ファイルから導出した新しい鍵を使い、鍵ファイルは Argon2id によりパスワードでロックされています。</p>
+        </article>
+        <article class="card tone-gold">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityVerified">保存のたびに検証</h3>
+          <p data-i18n="txtSiteSecurityVerified">保存のたびに、前のものと入れ替える前にもう一度復号して比較し、平文データと暗号化ファイルの SHA3-512 をその横に置きます。開くたびに両方を確認します。</p>
+        </article>
+        <article class="card tone-purple">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityCrash">クラッシュに強い</h3>
+          <p data-i18n="txtSiteSecurityCrash">保存は始める前に、手順がひとつずつ書き留められます。途中でコンピューターが止まっても、次の起動時に完了させるか元に戻します：前のバージョンか後のバージョンのどちらかになり、半分だけになることはありません。</p>
+        </article>
+        <article class="card tone-slate">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file"/></svg></span>
+          <h3 data-i18n="ttlAboutNothingReadable">ディスクに読めるものを残さない</h3>
+          <p data-i18n="txtAboutNothingReadable">一時ファイルも、プレビューも、検索インデックスもありません。コピーを保存しない限り、ノート、画像、添付ファイルを読めるのはアプリのウィンドウの中だけです。コピーしたものは、「設定」で決めた時間が過ぎるとクリップボードから消えます。</p>
+        </article>
+        <article class="card tone-brand">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityOffline">常にオフライン</h3>
+          <p data-i18n="txtSiteSecurityOffline">アカウントもサーバーも、分析も追跡も、クラッシュレポートもありません。Android アプリにはインターネットを使う権限がまったくなく、ライブラリが権限を求めるとビルドが失敗します。</p>
+        </article>
+      </div>
+
+      <article class="card under-the-hood">
+        <h3 data-i18n="ttlSiteHood">内部のしくみ</h3>
+        <dl>
+          <dt data-i18n="lblSiteHoodEncryption">暗号化</dt><dd data-i18n="txtSiteHoodEncryption">AES-256-GCM（Crypten の暗号バージョン CV1、Bouncy Castle 経由）、認証付きの 1 MiB セグメント</dd>
+          <dt data-i18n="lblSiteHoodKey">鍵ファイル</dt><dd data-i18n="txtSiteHoodKey">Crypten の <code data-i18n-part="format">crypten-key/1</code>。Argon2id によりパスワードでロック</dd>
+          <dt data-i18n="lblSiteHoodChecks">確認</dt><dd data-i18n="txtSiteHoodChecks">平文データと暗号化ファイルの SHA3-512 を、すべてのバージョンの横に。各画像と各添付ファイルの SHA3-512 は、ノートと一緒に</dd>
+          <dt data-i18n="lblSiteHoodWorkspace">ノート</dt><dd data-i18n="txtSiteHoodWorkspace">JSON（<code data-i18n-part="format">crypten-notes-data/1</code>）。ワークスペースを開いている間だけメモリ上に、ディスク上では暗号化された状態でのみ</dd>
+          <dt data-i18n="lblSiteHoodPictures">画像</dt><dd data-i18n="txtSiteHoodPictures">JPEG、PNG、GIF、BMP。それぞれが Crypten 独自の形式のファイルで、名前はランダムな ID</dd>
+          <dt data-i18n="lblSiteHoodSignatures">署名</dt><dd data-i18n="txtSiteHoodSignatures">ML-DSA-87（FIPS 204）。寄付の情報とすべてのリリースに署名</dd>
+        </dl>
+      </article>
+
+      <!-- What the apps say on About, word for word (WebsiteTest). -->
+      <div class="cards cards-2 honest">
+        <article class="card tone-amber">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlAboutVisible">暗号化が隠さないもの</h3>
+          <p data-i18n="txtAboutVisible">ワークスペースがあること、その名前、どの鍵が必要か、いつどのバージョンのアプリで作成・保存されたか、以前のバージョン、画像、添付ファイルがそれぞれいくつあるか、ファイルの大きさです。タイトル、文章の言葉、画像や添付ファイルの名前がわかることは決してありません。</p>
+        </article>
+        <article class="card tone-blue">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-picture"/></svg></span>
+          <h3 data-i18n="ttlAboutPictures">画像は元のまま</h3>
+          <p data-i18n="txtAboutPictures">画像は、持っている情報もすべて含めて、1 バイトも変えずに保管されます。写真からは撮影した場所と日時がわかることがあります。ワークスペースの中では、それもほかのものと同じように暗号化されていますが、画像を渡した相手は読むことができます。</p>
+        </article>
+      </div>
+
+      <aside class="warning" aria-labelledby="warning-title">
+        <h3 id="warning-title" data-i18n="ttlSafety"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>私たちがパスワード、鍵、データを尋ねることは決してありません</h3>
+        <p data-i18n="txtSafety">Crypten Notes の誰も — 開発者も、私たちの「会社」も（私たちは会社として分類・運営されていません）、本当に誰一人として — あなたのパスワード、鍵ファイル、ノート、その他のデータを求めることは決してありません。メールでも、メッセージでも、電話でも、どんな理由があっても。</p>
+        <div class="warning-points">
+          <div>
+            <h4 data-i18n="ttlSafetyFakeEmails">偽のメールに注意してください</h4>
+            <p data-i18n="txtSafetyFakeEmails">詐欺師は私たちの名前や見た目をまねることがあります。連絡は「お問い合わせ」に記載の公式アドレスだけにしてください。返信する前、リンクを開く前、送られてきたものをダウンロードする前に、そのメッセージが本当は誰から来たのか必ず確認してください。</p>
+          </div>
+          <div>
+            <h4 data-i18n="ttlSafetyLost">失ったものは戻りません</h4>
+            <p data-i18n="txtSafetyLost">パスワードを忘れたり鍵ファイルをなくしたりすると、私たちには復元できません — ほかの誰にもできません。それは欠陥ではありません：強力な暗号化は、決して破られず、元に戻せないように作られているのです。</p>
+          </div>
+          <div>
+            <h4 data-i18n="ttlSafetyRecovery">「復元」の申し出はすべて疑ってください</h4>
+            <p data-i18n="txtSafetyRecovery">パスワードを復元する、鍵なしでワークスペースを開くと申し出る人は、強力な暗号化が防ぐために作られていることを約束しています。鍵やファイルを誰かに送る前に、何度でもよく考えてください。</p>
+          </div>
+        </div>
+        <p class="warning-again" data-i18n="txtSafetyAgain">もう一度言います：私たちがパスワード、鍵、データを尋ねることは決してありません。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Download ============================================================================================ -->
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteDownloadEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>ダウンロード</p>
+        <h2 id="download-title" data-i18n="ttlSiteDownload">Crypten Notes を<span class="accent">入手</span></h2>
+        <p class="section-lead" data-i18n="txtSiteDownload">Windows と Linux 向けのバージョン <span data-i18n-part="version" data-version>0.0.1</span>。Android は Google Play で準備中です。アカウントも登録も不要：ダウンロードして始めるだけです。</p>
+      </header>
+
+
+      <div class="release">
+        <img src="../img/logo-192.png" width="64" height="64" alt="">
+        <div>
+          <p class="release-name">Crypten Notes <span data-version>0.0.1</span></p>
+          <p class="release-meta" data-i18n="lblSiteReleaseMeta">無料 · Windows · Linux · Android は準備中</p>
+        </div>
+      </div>
+
+      <div class="tabs" data-tabs="os">
+        <div class="tablist" role="tablist" aria-label="お使いのシステム" data-i18n-attr="aria-label=altSiteSystems">
+          <button class="tab" type="button" role="tab" id="tab-windows" aria-controls="os-windows" aria-selected="true"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Windows</button>
+          <button class="tab" type="button" role="tab" id="tab-android" aria-controls="os-android" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg>Android</button>
+          <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="os-linux" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Linux</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-windows" aria-labelledby="tab-windows" tabindex="0">
+          <h3 class="panel-title">Windows</h3>
+          <div class="runners">
+            <article class="runner tone-brand" id="runner-installer">
+              <p class="runner-badge" data-i18n="lblSiteRecommended">おすすめ</p>
+              <h4 data-i18n="ttlSiteRunnerInstaller"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>インストーラー</h4>
+              <p data-i18n="txtSiteRunnerInstaller">Crypten Notes を専用の Java とともに Program Files にインストールし、スタートメニューに登録します。アンインストールは Windows の設定から。鍵ファイルとワークスペースは保存した場所に残ります。</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsNothing"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>ほかに何も必要ありません</p>
+              <a class="button button-primary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_embeddedJRE27.exe" data-i18n="btnSiteDownloadInstaller">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>インストーラーをダウンロード
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_embeddedJRE27.exe</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">署名と SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-installer" data-sha3>d37342c7 7b1435b9 475713ac 4ed23a6b 9e36e8ea f7d28236 3b397630 48cfa64b 8e2dc6be a0d90be8 7ac762fd 0035f9a6 768a8379 d5b57a93 98fa956d cf82a76b</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-installer" data-copy-joined data-copied="インストーラーの SHA3-512 をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedInstallerHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 をコピー</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">署名</p>
+                  <code class="hash runner-signature" id="signature-installer" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-installer" data-copied="インストーラーの署名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedInstallerSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">署名をコピー</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-green" id="runner-portable">
+              <h4 data-i18n="ttlSiteRunnerPortable"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>ポータブル版</h4>
+              <p data-i18n="txtSiteRunnerPortable">好きな場所に展開して <code data-i18n-part="exe">CryptenNotes.exe</code> を実行してください。何もインストールされず、専用の Java も同梱されています。</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsNothing"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>ほかに何も必要ありません</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_embeddedJRE27.zip" data-i18n="btnSiteDownloadZip">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.zip をダウンロード
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_embeddedJRE27.zip</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">署名と SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-portable" data-sha3>98a89ea9 36b5d1d7 e84e1434 5e8937de bace6280 385f3902 05f6e0c3 fa2386bf aa2a8f81 5cd11ac4 3e757ac1 7dae570e 1d5baaa9 ab09f595 2c633e72 19191dfc</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-portable" data-copy-joined data-copied=".zip の SHA3-512 をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedZipHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 をコピー</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">署名</p>
+                  <code class="hash runner-signature" id="signature-portable" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-portable" data-copied=".zip の署名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedZipSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">署名をコピー</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-blue" id="runner-launcher">
+              <h4 data-i18n="ttlSiteRunnerLauncher"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>ランチャー</h4>
+              <p data-i18n="txtSiteRunnerLauncher">コンピューターにすでにある Java で動く、小さなダウンロードです。</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 27 以降が必要</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1.exe" data-i18n="btnSiteDownloadExe">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.exe をダウンロード
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1.exe</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">署名と SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-launcher" data-sha3>49d91e83 f17fcb0a d3dd862e 1b6df343 84c8290e b504c49a bfad87f9 110fd297 7e01be94 7e46abf4 b64fe47b 1e13487c 59e76b2b b6c76f84 f65629a6 222fbfe6</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-launcher" data-copy-joined data-copied=".exe の SHA3-512 をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedExeHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 をコピー</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">署名</p>
+                  <code class="hash runner-signature" id="signature-launcher" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-launcher" data-copied=".exe の署名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedExeSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">署名をコピー</span></button>
+                </div>
+              </details>
+            </article>
+            <article class="runner tone-purple" id="runner-jar">
+              <h4 data-i18n="ttlSiteRunnerJar"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Jar</h4>
+              <p data-i18n="txtSiteRunnerJar">アプリをひとつのファイルに。ダブルクリックするか、<code data-i18n-part="command">java -jar crypten-notes_v0.0.1.jar</code> を実行します。</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 27 以降が必要</p>
+              <a class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1.jar" data-i18n="btnSiteDownloadJar">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.jar をダウンロード
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1.jar</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">署名と SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-jar" data-sha3>4aa92214 8126cf18 24956133 f1388f7e ef2a52a4 f9033a4b 80e500a1 76401498 14430b03 4421a59a b68b07e9 2a5140ed cac7a3b2 79e10f70 f406c555 730045c7</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-jar" data-copy-joined data-copied=".jar の SHA3-512 をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedJarHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 をコピー</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">署名</p>
+                  <code class="hash runner-signature" id="signature-jar" data-signature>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</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-jar" data-copied=".jar の署名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedJarSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">署名をコピー</span></button>
+                </div>
+              </details>
+            </article>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-android" aria-labelledby="tab-android" tabindex="0">
+          <h3 class="panel-title">Android</h3>
+          <div class="card soon tone-green">
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg></span>
+            <div>
+              <h4 data-i18n="ttlSiteAndroidSoon">Google Play で準備中</h4>
+              <p data-i18n="txtSiteAndroidSoon">Android アプリも完成しています：同じノート、鍵ファイル、エクスポートを、指紋、顔、または PIN でロック解除し、インターネットを使う権限はありません。提供は Google Play のみで、公開されたらここにリンクが表示されます。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="os-linux" aria-labelledby="tab-linux" tabindex="0">
+          <h3 class="panel-title">Linux</h3>
+          <div class="runners runners-single">
+            <article class="runner tone-brand" id="runner-linux">
+              <h4 data-i18n="ttlSiteRunnerLinux"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Linux 用 Jar</h4>
+              <p data-i18n="txtSiteRunnerLinux">アプリをひとつのファイルに、Linux（x64）用の JavaFX 入り。<code data-i18n-part="command">java -jar crypten-notes_v0.0.1_linux.jar</code> を実行するか、デスクトップから開きます。</p>
+              <p class="runner-needs" data-i18n="lblSiteNeedsJava"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 27 以降が必要</p>
+              <a class="button button-primary button-block" href="https://github.com/obi-tirips/crypten-notes/releases/download/v0.0.1/crypten-notes_v0.0.1_linux.jar" data-i18n="btnSiteDownloadLinux">
+                <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Linux 用をダウンロード
+              </a>
+              <p class="runner-file">crypten-notes_v0.0.1_linux.jar</p>
+              <details class="runner-proof">
+                <summary data-i18n="lblSiteProof">署名と SHA3-512</summary>
+                <div class="runner-proof-body">
+                  <p class="runner-proof-label">SHA3-512</p>
+                  <code class="hash hash-groups" id="sha3-linux" data-sha3>e3be9f6b 2d6b0842 a2d66bac a1ce04c0 f4838422 16744ad7 7d609d30 796b73e4 b17cfae6 db387b5e 90948751 af73860a a79d6983 1d45b7ff 4320d680 6698bdee</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#sha3-linux" data-copy-joined data-copied="Linux 用 jar の SHA3-512 をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedLinuxHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 をコピー</span></button>
+                  <p class="runner-proof-label" data-i18n="lblSiteSignature">署名</p>
+                  <code class="hash runner-signature" id="signature-linux" data-signature>2M6HGh6e4rusG9UKp3vPU5d8QtRcUekHBdXLVRH5Y5D3z7i9nbAcDuBpkQa9Boc8Agh2YkYvgZiuCnPcwC2xnHbXbZhbfHSnCsr5XaexdR3tvx24yS5qqPAFLW3TW3gZ4vvup7u5WQJ22tZfvuG4nJb48MLQ6WNEerrniqdXToHe73tFcsytVwfvDugtx3de1rQo5gXhjc8vkBvGSSx1trTsiYdqak35j2ih99r2A34qCP5n6t3KhiB1MxnrA18ZTLq41J3bzWyKHjBxoqA378ywxdzEddqwABqUrXKbrnad1JpsnGS28DxgpnW5RnGjZhEbZBWAE8GQRhRqnKkDhpRHnLnN8JhhNRMfHP7mP4XtVCywH4zKfVDDVZDHQux5dKKs9LT1ge3EpSsERaf7rYhbnMurmQNvNkJ1X5nPhDqCX92YAYKex3hE3UFHhGguypaqtcBJUVsTUEpefMw9d6xpX5dTqCnMPdfF21DCrjsUFyd9FgTHEpVcRniSc9YyHoKqhsGhRywqK6ZFTxvC71opo7kLJqDNwHpLVpoNriWKwGiMMwCkeTLVnKC4k6rrKRGEVHGapDFeuUAfZimtAciRVMRKRBVWdJQXhJTKSj5onFsj9x4HrvLRKBSWC9aKxwNPcsx9aNrR6p5MdNbZmKmq6grMppkN2hE5s8ip5PszKBxxUJq7HVQsmx7LUJLbfVwK3pq6Ddau4Ppc8CBLP5AirGUSVmo2P1eXDBTLbtMSmVS1q1zwK32BUV5LRBpWMPE6gWegQbGueo81fdEnE8pK4iQyr3QSNsCm7r4dge6CubqTRpZPL2Zb6FFjzW4EyydD37RJxYy5nptZtGCcDC5ddjPg5pHu1KCjxpBqyPPyEuCgeUNaAZv9NNZkaESsjkha7CkM14BzBoLxWiWqbLQrftBupxdP9XCUbhkMHHpoKxuq7T6UbRRamZgnFsShphnftsvgZGYgos9e3acJk6btppekPpWdonPhAQxKEkZRJGnZCsHSopdzqz8zuitWhNLDbpUiKZsmxXkysFYS5MAjwW8NZecK9vmTNjwi8cYpHd6ifS4wEqUPWN2enMyzS2jh13dbFMEEUy4tSic6fFiYvYeAxqRM4BNKoxx5RVEzLQQjjSrecRBRT5LfnkJfGuv4M2pNPRFvhW8v6RQrFM6YWWbbdCtFV9dunip7PnxCkwsv5pJ3SkJKB1eZ2xAJoNouuxA6NDhJV2HDb5tYTrEW1TUVCQgFAaw1StBHZybFAXPFz9jd8otaSoUoThMrqDMzS1C1TFXFtzccbx693S7249FbNZYi98j7gEiXnSW7YJfJoB1Zu9jTsVH7nrFRxeqmSV7P3FQNfqHGoq5xXYxeCm2SgpHXxLBHimWui7pgC57YAGSDAbTVwnwmSJwN7EpPiQv4U3j2553ApzuyxcmTn7ngB6qM34qggL3SBX9C3crYrYrAza7yKym1a4ogDVoGoMfvHjBTWJfaSZMgLKRiUTvmuRtDGB6msKiRKpWRW9Ug4YPxLxkiR2922ZsTkNbTwvTAS7WyJnLykSvTtoZwUsSJAgdJMBKPzd4yRqvrM667dFzLVERw5Bvd4coDVFHBUpPRq5fKrFGvuth9pbjWwJwthQZpb42Hf2td66XK5W5Sdc4wtxPH4GCpSZgRDviE683teWojyQe2SNNQaqsHMNH3gRhFB6aoHiVR5FntRZtXNtBScrEzerMqFHWQtT1nwmQ8jLaurtMk7F1uwHqcfHRjbNbJ95uxCseAy7aKX4ZqaiiwfG4tmPtGV6rn7kzYZZWVuYb13Tk7cWkcNrKBu444DwxNdF2cXHF7V5SbCGjQXEr9fFRNGEtf9jg26wnyZx4R2LrdmWSwcMYwKzR2jdr5RqfgtGXcwoGJnTUcnF7JvsWqzZeYurpXcgfwm8JHyDLhtnQMimJS52MYETyn1UY81BPGKrmzdtQ4BDZesd2AG3pPWdsmVxLYgYXukpyxTKPAuBDfmGi6vJNsqpT3wGXxjFbpuF6XJNCqosKCH8Xmz89GM1hbfSpwLW66UKtykBmJZbtpAfyco7kXNUhud8v9p3ybgh9paczc88WSyLtpbyV4mqfuxtt5QHtafZ6BnVNRnaxP4aa9RByE653zQuiWMU8M2YjGFbE8Srjib7VoGWTnbkNkVAeEYmC8WE6N6LHD8zmZFXrXhNr7x7gEUqysu4otyAosTn8CSpxgnzGTnBXUBuQ3GoCvoaU2ju6dRFZsozzA1qzXn6ZSUnFnEEwfGKujajpDBUzkwvBh14nDY3mUZJScJJjRf1d2yhns7p2Nzjio3siyY1YeQ3AhAuCEVmzdg2BU4WwmgGSzmVLgW121to6nGcA4jVep5zC6mivYxt5igeaXWhoBsExapgh4hBZYYxMaRMNysePFC6JWgGgiiLhLECikES4GmTasgGs49cq3tE85qtbNQR3rjQnCEagaNV5ZJ7CCqP3H57P8USWNVrdsWte2hmnWmBpmvWdnPRVzTYxfTjVGQjrqAVX5bEzckiZZuUDYVc8unqrPDKFJgJt6Gx4x99oeGWJUKjmSVNxJ4GV3E8mnzeMg2j8z2fW32XNSJWjUFiUcGK52ZSWQ3xDcw4tscRWT5ro1EdpKx7Vbk7L9mBReZeMbwojJVKsiXAej7Mb2scYRikCf9dbm5YMa4BHdzAAAtue8wJQAqzD1HeLzQjSvvmHipo4uWWGUM2Cs9VygdKisS4ZXeKty5VEi4cwWQSMiVGsdb11s6hTNaFMYzv8pWxF3XaPA96FY1aX54SE3pcXJwLgSVRKXQN6SXgfXkSmk73C8qkU72b4yVqojSGpbqFCRupdfxYxqY5kuRjDkxKAY2YbS7p6oe9Ui2s2c2tgvJ61J42cqU3PrZ6tfWfh2mGtfFUZ5GPJdF7uJWRAN5AC8ACTAyWNkMpYpsrinrHw7Gfh8kwCkbnjQJNEU6Z9uH2rbhoujNKVKEGfACwEw65qLtZJCRwchiCsqr2ztzY9BJ9mEvEvzcK6jgzhzaxhzpAUdeVkoWHsJr7QYRdECFxreEJRvxabpVXrWQ1h32WMH6B4gU14bJWv5DaFnj5hVQLefjYN81ENz81XSogZRL5BzSmpKrGGTpHRB6d2828t3DxpopStHxwNsrTWBapnmYxC68aNUMhqx8QWjjDCJ1Y94dA5gmZfaeZsRUM67VqhJU3j3k7bniHb6t2K8kxzNeHHbbZoebMQVNkGJK2LKAhkKPdMVRq4qJCH2kUJwnkRbCZPCB2yPCu3sVpmJ5aunfXNjLwGjLe8eZDKCuQEZ47UFNon2Yttkn9pGzMSy88X4D1ANPSuUEobi2imnAywTK2qn9Wtj9GNZbhV8s4e4bpj92ubxWjww5vuBBhWu1x6EFKSnBcZ48Zvghoz2qV7Pw6YichWfwhZjwJbHYjqFacv3d5mohUvX6iw4z5n6KHpeuvKoVvi65G9448Uw1jfNnaKsLTJYufc3i9vzDbAHnF1nDuCELMcYuqnmbcRrPtbh9xJCb7PetVGbD1uZJgjuo5W92mypNC3f5Vqui4x7NHDtTpfFVsbnDcmiKmoFLtfBV184CLmhq2E3LJe12CTSnV1LPzQTzi37ZbATzLwDurVveGkJaYm8HgapGUkecwEvfjaGjgBNvVYJwiJvnJocXFRSTaBkMQ3w8ay8g3XA6yVLn2Yj1EPCRk9GWARvM9vwheWquA2yuVCz8jRbbKJKBCofz969myMxrjuQtm6JdzP6uzMAbLQcVYQSLVro7rdwPoK4wQSzfCuDFVTUiSo9G1ZKcEEojJX8kQ2tFwPn5sCQ2vuURRftZP5kWm1LBhkwtQqRkASpJwhE98aJ2e8TaHhKBScRsuHWGQS1kKPzrfmjLhZjQbuEzQoRtTkUHugRHeg6MB8xgKKNi8eTV2tkEzevKBM6gDjh93S9wV84iEUrwPxqWjoQVKGykKemvG53NEjgMsqB9niVvC6yVwmKZcC1v43MWruTsydE1BRKF9iYySzRzsZWRBPeUag7VKaqKSxRBfPZMZeBCgVpkS75pr9ntyjtF4ZzMLDpH98kXFBY9yWJ7uFxZCbTWwQ25vabtkdxXuvFDLLDrpH4gyMVAe8vao7E2Lcp81exJPjtb1wzjsHzTERBBFJS2NbenmBP3pMooR9vHATxV4EKJNWVLz9LeQBXsMKQW6kQ1rZ3M9d9hcBnFnxEfhyceNttWYjcshUZnypqboD2M5f6wkaMeb3DMmTFE6kYVuZhzGzAHHK9Com7ipDXYKLPRpAk4vKMfd6ExmSNQa1KYBju9XCK4jcVa2K5yLa2wQJNrgjdotkJpQEzPBH5TUPaBRfYd92WYqVDHRpxbw4onQyKvkLoZjLQWozvA83kKe9v9ojpFgfngx99QUcsz5hfStvbavDvH5eCGkG3m9Y4LCSyap1yvSRJhqvnwb7J6V9ZkDAECVPwjADZGhKQodrnMJm5e9S41DXXUep2KbTuo33st6cLE8ebFw8bK7ZfEXyFtzCZBb2HcvwLMjKfRGAcG4WY3dh7jpNQMwFerKzo46R8XojT3RGxaZsLnsHgjQkPKWtMWHoxSLFMK7f1Sy8mxuri6hb9Ho2JJwT6xBHatLHERiDtfbxxj3PowpbTAYXhWgXzrNTU9KZGutXThgAfgk7RKyKKrELSsgJqaBvBaMGmdmZ4CurBKEuu6HSyxTcJveGBiHLNViJfDtz7iGS4gK6TShfWkpoDGui8u3THUJdXbYCJCV2iJVRgVUZ4voeYvYeR837WoFyTvLPTewfLi4mDH526eNQLBpsCbH7dZG92ZpZWPf5TJfgoseLSzu8NhhXUzn4RHsZ9LQ2KQnLLX7ayhRZcE9rBydqDzMx3eNywcSBGxyMLWGmpfVHwnQFUCcfCkMptZuUtMWKiquxKueWasebFxcABTpA4cutA5Vt6eT6SyZGAHDK7gBexzAzhCKcQaqRMx2v9euQ6mopduKg8tQFaSErzxF2ATm5aNpXQEPZh5SbmtzTvUpAhZPVBmqE3NXh8495uG2JJXTeyR7isKJMH4md6LeExbPjF2B5e7vSnp1U2YpCg4iy52dHq8TGbH9W1wpsWekktLCNboSftEXjYWm2v5FQ6EcPQUdsTQp3s7zgdu9iG2aW4sJBwFN8PkzYK3uNqYHwtWBS1pgyAuLtNon1bso2Bo8EUhX6bkz99X31PzmB8Pt9NHHr93SqCxJVadpR7wnGMPvWw2cVhCRmRQB2joRRkX2kcAQztK5xisQihSGA8DJ9wdJeR7tWS6oHqwNNhd4pHkpzHSFXP7m2kR33FiFRPbGpiusdne8evb4qoUD3HvnZ6e2f1UcGhfXLBxqiiwBTKQLjNEWCUNyHZr2k5FqQvnmbMZgs8UesQoVsTw3vvgsd9nkuuF3Tp3uqZ1x1sQ8CmP5ShSSm8CnsquC3MEEJCd77jkjWNq5Ae7EnRWz6uPXKngsXzCSs1mLeyFFj5xdF7Q3QmuHU5m7CbHrwzUo1Bhz4RCMBDgLjn1LnfkQFJsi2NbCfwpKh6D8pAvranvzNHCvDN324hCHYu32F2C3EFDeec5K9T3sQNyS3HE2NC5HjHmXLfyvWfnLxGk7PEV7AQN3q9WBZkKpDSs4SYjcRPBSzMBkG4iq2AWbG2M1BVG6AMAwGdYz7VGGYj929uEn9xucjPfFqMQUSDEynaHjKxBzzyM1BcWxEpswuodwW611i8rgNs4Vdms5zB7t9ZHPQopmNtb3V1jGfJ5kAPduVQTb2mP1MhzwHCgUWVTJihwdyyKzNuRk2AbXrWtXfv1FpGb4g5t2oDT9VrFZ59gHJHWRdDRhi12ManDGL16gvncJhEz59Wo2a5WWzdoSfdgUeTjBJbyR7rwhRz1nhBT6odJ83WA1XGzYt5XUZN2RgBDnoxfgiV88rEBNACr2fZhjaxLoq2FeJ3kaTPKg2n8gakoeWAZdQPSXy5CjNrshpCTdo1YxphBMDnG9KvyKoV9LcgBhwPJYHT1WRhD5VkubnNncFRQqx6tuR1kgqABMCtW3ZDxfoA4SPDpF7JXJbxYyMTC1CDvkif1YTiTh89yREo24y8SZYwA3dv7vTxDaiobvWbPER7Ty1qxScKn4Rf1jgRTnBbkqSi3FjffUMNioCAAWAbBYNFV8sdEfaNBdGxeQJxHXtTsfCG5HZd6UUCvDAAxBFR2Je7pRUtJqbLtJdaCPFTUQ6tXX2R5xb1r6ykYoYJstBELXvivTH2cG1wKErk8ooWPkarSpukYdPj9MxT2ErGtrEz2NScTVAKte4YYYV9H6VdQ5gRXHv9YYkXidaSL</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#signature-linux" data-copied="Linux 用 jar の署名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedLinuxSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">署名をコピー</span></button>
+                </div>
+              </details>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards cards-2 download-notes">
+        <aside class="card tone-amber">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteFirstStart">初めて起動する前に</h3>
+          <p data-i18n="txtSiteFirstStart">鍵ファイルとそのパスワードの<strong>両方</strong>がなければ何も開けません — 初回起動時にアプリもそう伝えますが、ここでもお伝えします。鍵ファイルのコピーを安全な場所に保管し、パスワードは自分だけが見つけられる場所に書き留め、ときどきワークスペースの暗号化エクスポートを作ってください。</p>
+        </aside>
+        <aside class="card tone-green" id="check-download">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteCheck">ダウンロードを確認</h3>
+          <p data-i18n="txtSiteCheck">リリースのすべてのファイルは Crypten Notes 専用の ML-DSA-87 鍵（FIPS 204、コンテキスト <code data-i18n-part="context">crypten-notes-release-v1</code>）で署名され、その署名と SHA3-512 がこのページのファイルの下に表示されています。デスクトップアプリの「情報」に鍵のフィンガープリントが表示されるので、こちらと見比べてください：</p>
+          <code class="hash hash-groups" data-key-fingerprint>d2b6cd24 6880c089 901861e1 b7b7dddc 75bf7792 c0684d9c ee467d55 de0f452c 3f14a04b 50229e58 859718a8 446d2a94 1016fb3e 15979be8 43091858 9906e839</code>
+          <p data-key-file data-i18n="txtSiteKeyFile">公開鍵そのもの（Base58）：<a href="../crypten-notes-signing-public-key.txt" data-i18n-part="file">crypten-notes-signing-public-key.txt</a>。</p>
+          <p data-i18n="txtHashToolsWhy">この SHA3-512 は、Crypten Notes 以外の別のツールでも確認してください：改ざんされたコピーは、どんなファイルでも本物と判定しかねません。計算できる無料ツール：</p>
+          <ul class="commands">
+            <li><span data-i18n="lblHashToolWindows">Windows 11 24H2 以降、標準搭載</span><code>certutil -hashfile &lt;file&gt; SHA3-512</code></li>
+            <li><span data-i18n="lblHashToolLinux">Linux、OpenSSL（ほとんどのディストリビューションに導入済み）</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+            <li><span data-i18n="lblHashToolPython">Windows と Linux、Python 3（Windows では python3 の代わりに py）</span><code>python3 -c "import hashlib,sys; print(hashlib.sha3_512(open(sys.argv[1],'rb').read()).hexdigest())" &lt;file&gt;</code></li>
+            <li><span data-i18n="lblHashToolGitBash">すべての Windows、Git for Windows の Git Bash</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+          </ul>
+          <p class="muted" data-i18n="txtSiteCheckFile"><code data-i18n-part="file">&lt;file&gt;</code> はダウンロードしたファイルです。</p>
+        </aside>
+      </div>
+
+      <aside class="card tone-amber update" aria-labelledby="update-title">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+        <h3 id="update-title" data-i18n="ttlUpdates">更新する前に、今のバージョンを残しておく</h3>
+        <p data-i18n="txtUpdates">Crypten Notes の新しいバージョンはどれも、以前のバージョンが書いたワークスペースとエクスポートを開けるように作られています。それでも、新しいバージョンでワークスペースが開けるまでは今使っているバージョンを残し、更新の前に暗号化エクスポートを作ってください。</p>
+        <p data-i18n="txtUpdatesDesktop">以前のバージョンは、ほとんどの場合、GitHub の Crypten Notes のリリースのダウンロード履歴（github.com/obi-tirips/crypten-notes/releases）にまだ残っています — ただし、確実に頼れるのは、今使っているランナーのあなた自身のコピーです。</p>
+        <p data-i18n="txtUpdatesAndroid">Google Play は更新を自動でインストールします。新しいバージョンを確認するまでこのバージョンを使い続けるには、Google Play で Crypten Notes を開き、︙ メニューをタップして「自動更新を有効にする」のチェックを外してください。</p>
+      </aside>
+
+      <aside class="card tone-purple update" aria-labelledby="recovery-title">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+        <h3 id="recovery-title" data-i18n="ttlUpdateRecovery">新しいバージョンでワークスペースを開けないとき</h3>
+        <p data-i18n="txtUpdateRecovery">Crypten Notes の新しいバージョンはどれも、以前のバージョンが書いたものを開けるように作られています。万一開けなくても、何も失われません：ワークスペースのファイルはそのままで、それを書いたバージョンなら今も開けます。</p>
+        <ol class="recovery-steps">
+          <li data-i18n="txtUpdateRecoveryStep1">以前のバージョン — 最後に使っていたもの — を用意します。あなた自身のコピーがいちばん確実です。以前のバージョンは、ほとんどの場合、GitHub の Crypten Notes のリリースのダウンロード履歴（github.com/obi-tirips/crypten-notes/releases）にあります。</li>
+          <li data-i18n="txtUpdateRecoveryStep2">以前のバージョンでワークスペースを開き、すべてを暗号化エクスポートします（エクスポート、暗号化オン）。</li>
+          <li data-i18n="txtUpdateRecoveryStep3">エクスポートとその 2 つのハッシュファイルを、それを封印した鍵ファイルとともに、自分だけが触れられる場所に保管します。</li>
+          <li data-i18n="txtUpdateRecoveryStep4">新しいバージョンを開き、そのエクスポートを同じ鍵で新しいワークスペースとして復元します（ワークスペースのページまたはインポートの「安全なワークスペースを復元」）。</li>
+          <li data-i18n="txtUpdateRecoveryStep5">新しいバージョンだけで使い始める前に、すべてのフォルダー、ノート、画像、添付ファイルがそろっていることを確認します。確認が済むまで、以前のバージョンのワークスペースは残しておきます。</li>
+        </ol>
+        <p data-i18n="txtUpdateRecoveryWhich">どのバージョンが書いたか：ワークスペースの説明ファイル（crypten-notes-workspace.properties、フォルダー内のテキストファイル）に、それを作成したアプリとバージョン、最後に保存したアプリとバージョンが記録され、鍵ファイルにはそれを作ったバージョンが記録されています。</p>
+        <p data-i18n="txtUpdateRecoveryDesktop">コンピューターでは、各バージョンのランナーをそれぞれ別のフォルダーに置いてください。Crypten Notes は一度にひとつしか動きません：もう一方を起動する前に、片方を終了してください。</p>
+        <p data-i18n="txtUpdateRecoveryAndroid">Google Play は最新バージョンしか提供しないため、古い Android アプリをそこから再びインストールすることはできません。そうならないように：最近の暗号化エクスポートとその鍵ファイルのコピーを、スマートフォンとは別の場所に保管してください（エクスポート、ワークスペースのセキュリティの「ワークスペースの有効な鍵」）。万一新しいバージョンでワークスペースが開けなくなったら、そのエクスポートを作ったバージョンのデスクトップアプリで復元し — Android アプリのエクスポートと鍵ファイルを読めます — そこでこの手順に従ってください。</p>
+        <p data-i18n="txtUpdateRecoveryRescue">どのバージョンでも開けないときの最後の手段：Crypten そのもの — Crypten Notes の土台であるファイル暗号化アプリ — が、同じ鍵ファイルとパスワードで、暗号化エクスポートを普通の zip ファイルに復号できます。中には、ノートが JSON として、画像と添付ファイルが元のまま入っています。ワークスペース自体のファイル（workspace.json.crypten と、images フォルダー内の各画像と各添付ファイル）も復号できます。復号したものは必要な間だけ保管してください。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Donate ============================================================================================== -->
+  <section class="section" id="donate" aria-labelledby="donate-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-red" data-i18n="lblSiteDonateEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>寄付</p>
+        <h2 id="donate-title" data-i18n="ttlSiteDonate">Crypten Notes を<span class="accent">支援</span></h2>
+        <p class="section-lead" data-i18n="txtSiteDonate">無料で、広告もなく、何も収集しません。役に立っているなら、寄付がこの先を支えます。</p>
+      </header>
+
+      <div class="donate">
+        <article class="card tone-red">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>
+          <h3 data-i18n="ttlSiteThanks">ご検討いただきありがとうございます</h3>
+          <p data-i18n="txtSiteThanks">Crypten Notes は商業目的なしに作られています：価格も、サブスクリプションも、広告も、アプリ内で買うものもありません。寄付で何かが解放されることはありません — アプリは誰にとっても同じです — が、アプリを最新に保ち、すべてのメッセージに答え、すべての不具合を直すための時間をまかないます。</p>
+          <ul class="promises">
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg><span data-i18n="txtSiteThanksVersions">Windows、Linux、Android、そして暗号技術の進歩に合わせた新しいバージョン。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg><span data-i18n="txtSiteThanksAnswers">すべてのメールへの返信と、報告されたすべてのバグの修正。</span></li>
+            <li><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg><span data-i18n="txtSiteThanksSoftware">Crypten、Crypten Wallet Organizer、Crypten Notes、そしてこれから生まれるソフトウェア。</span></li>
+          </ul>
+        </article>
+
+        <div class="card">
+          <h3 data-i18n="ttlSiteHowDonate">寄付の方法</h3>
+          <p class="muted" data-i18n="txtSiteHowDonate">ウォレットアプリでコードを読み取るか、アドレスをコピーしてください。カードに記載された暗号資産だけを、記載されたネットワークで送ってください：別のネットワークで送ったコインは永久に失われることがあります。</p>
+
+          <div class="tabs wallet-menu" data-tabs="wallet" data-qr-label="{name} アドレスの QR コード" data-i18n-attr="data-qr-label=altSiteQrCode">
+            <div class="tablist coin-list" role="tablist" aria-label="暗号資産" aria-orientation="vertical" data-i18n-attr="aria-label=altSiteCryptocurrency">
+              <button class="tab coin" type="button" role="tab" id="coin-bitcoin" aria-controls="wallet-bitcoin" aria-selected="true"><span class="coin-ticker">BTC</span><span class="coin-name">Bitcoin</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-ethereum" aria-controls="wallet-ethereum" aria-selected="false" tabindex="-1"><span class="coin-ticker">ETH</span><span class="coin-name">Ethereum USDC</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-solana" aria-controls="wallet-solana" aria-selected="false" tabindex="-1"><span class="coin-ticker">SOL</span><span class="coin-name">Solana</span></button>
+            </div>
+
+            <div>
+              <!-- The wallets of support.yaml, in its order; core-desktop's WebsiteTest compares them. -->
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-bitcoin" aria-labelledby="coin-bitcoin">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Bitcoin</h4>
+                  <p class="wallet-network">Bitcoin mainnet</p>
+                  <code class="wallet-address" id="address-bitcoin">bc1qkau5dwwvnjw7x8rs0eae4mjdedsudwcnvp08qa</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-bitcoin" data-copied="Bitcoin のアドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedBitcoin"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">アドレスをコピー</span></button>
+                </div>
+              </article>
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-ethereum" aria-labelledby="coin-ethereum">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Ethereum USDC</h4>
+                  <p class="wallet-network">Ethereum mainnet (ERC-20)</p>
+                  <code class="wallet-address" id="address-ethereum">0x5a12B72aC43De48F218ca638AC3fa3A1c145158B</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-ethereum" data-copied="Ethereum USDC のアドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedEthereum"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">アドレスをコピー</span></button>
+                </div>
+              </article>
+              <article class="tabpanel wallet" role="tabpanel" id="wallet-solana" aria-labelledby="coin-solana">
+                <div class="wallet-qr" data-qr></div>
+                <div>
+                  <h4 class="wallet-name">Solana</h4>
+                  <p class="wallet-network">Solana mainnet</p>
+                  <code class="wallet-address" id="address-solana">GLFXSGpupRF4ash1K8Z64Xp4jX7pZscgNhxnVZz4D678</code>
+                  <button class="button button-secondary copy" type="button" data-copy="#address-solana" data-copied="Solana のアドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedSolana"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">アドレスをコピー</span></button>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="muted" data-i18n="txtSiteSendOnly">カードのネットワークでのみ送ってください。貼り付けたアドレスをここにあるものと 1 文字ずつ比べてください。</p>
+
+          <div class="fingerprint">
+            <h3 data-i18n="ttlSiteFingerprint">アドレスを確認する</h3>
+            <p class="muted" data-i18n="txtSiteFingerprint">Crypten Notes のすべてのコピーは、起動するたびに寄付の情報 — これらのアドレス、私たちの連絡先アドレス、開発者の名前 Obi Tirips — を SHA3-512 フィンガープリントと照合し、違っていれば起動しません。これがそのフィンガープリントです：</p>
+            <code class="hash" id="donation-hash">e310e1077aed007694ed157eb94a84b4ae3da326c01ac47dca0bcd46eb9d6f6b9ccbf82a93d7be09424b7edd4ce10a5b5c0584404400513f4114c0d64cbc7b21</code>
+            <button class="button button-ghost copy" type="button" data-copy="#donation-hash" data-copied="フィンガープリントをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedFingerprint"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyFingerprint">フィンガープリントをコピー</span></button>
+            <p class="muted" data-i18n="txtSiteFingerprintSigned">さらに、Crypten Notes 専用の ML-DSA-87 鍵で署名されています。すべてのコピーがこの鍵を持ち、それと照合します — <a href="#check-download" data-i18n-part="check" data-i18n="lnkSiteCheckDownload">ダウンロードを確認</a> にある鍵です：</p>
+            <code class="hash hash-groups" data-key-fingerprint>d2b6cd24 6880c089 901861e1 b7b7dddc 75bf7792 c0684d9c ee467d55 de0f452c 3f14a04b 50229e58 859718a8 446d2a94 1016fb3e 15979be8 43091858 9906e839</code>
+          </div>
+        </div>
+      </div>
+
+      <article class="card tone-blue refunds">
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+        <h3 data-i18n="ttlSiteRefunds">多く送りすぎた、または金額を間違えましたか？</h3>
+        <p data-i18n="txtSiteRefunds">誤って送った寄付は、下記の期間内にお申し出いただければお返しします — 全額、または贈るつもりのなかった分を。ご連絡ください（<a href="#contact" data-i18n-part="contact" data-i18n="lnkSiteContact">お問い合わせ</a> から、またはデスクトップアプリの「情報」の「寄付の変更依頼」から）。</p>
+        <ol class="rules">
+          <li data-i18n="txtRefundRule1">寄付を送った日から 30 日以内にご連絡ください。</li>
+          <li data-i18n="txtRefundRule2">寄付のトランザクション ID をお送りください。</li>
+          <li data-i18n="txtRefundRule3">送金元のウォレットアドレスをお送りください — トランザクションに表示されるものと同じアドレスです。</li>
+          <li data-i18n="txtRefundRule4">全額、または差し上げるつもりのなかった部分を、まったく同じアドレスにだけお返しします。</li>
+        </ol>
+        <p class="muted" data-i18n="txtRefundReason">なぜここまで厳しいのか: 一度も寄付をしたことのない人が、ある寄付を自分のものだと主張し、自分に送るよう求めるおそれがあるからです。トランザクション ID と送金元のアドレスが、その寄付があなたのものであることを示し、ほかのどこにも戻りません。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==== Questions =========================================================================================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title" data-nav="contact">
+    <div class="container container-narrow">
+      <header class="section-head">
+        <p class="eyebrow tone-blue" data-i18n="lblSiteFaqEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>よくある質問</p>
+        <h2 id="faq-title" data-i18n="ttlSiteFaq">よい質問に、率直な<span class="accent">答え</span>を</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary data-i18n="ttlSiteFaqFree">本当に無料ですか？</summary>
+          <p data-i18n="txtSiteFaqFree">はい、すべての人に。アカウントも、サブスクリプションも、広告も、アプリ内で買うものもありません。寄付が支えになりますが、必須ではなく、何も解放しません。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqForgot">パスワードを忘れたり、鍵ファイルをなくしたりしたら？</summary>
+          <p data-i18n="txtSiteFaqForgot">その場合、ワークスペースとその鍵で作ったすべての暗号化エクスポートは二度と開けません — あなたにも、私たちにも、誰にも。それこそが強力な暗号化の目的です。鍵ファイルのコピーを安全な場所に、そのパスワードを自分だけが見つけられる場所に保管してください。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSend">何かをどこかに送信しますか？</summary>
+          <p data-i18n="txtSiteFaqSend">いいえ。あなたのデバイス上だけで動きます：アカウントも、テレメトリーも、クラッシュレポートもありません。Android アプリにはインターネットを使う権限すらありません。ご自身のクラウドにバックアップするときは、アプリが暗号化ファイルを 1 つ作り、アップロードはあなた自身が行います。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSync">コンピューターとスマートフォンを同期できますか？</summary>
+          <p data-i18n="txtSiteFaqSync">いいえ。それにはサーバーが必要になります。暗号化されたエクスポートを一方からもう一方に持っていき、そこで統合してください。すでにそこにあるノートは二重に取り込まれず、何も上書きされません。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqPictures">画像が変更されることはありますか？</summary>
+          <p data-i18n="txtSiteFaqPictures">いいえ。画像は、持っている情報もすべて含めて、1 バイトも変えずに保管されます。写真からは撮影した場所と日時がわかることがあります。ワークスペースの中では、それもほかのものと同じように暗号化されていますが、画像を渡した相手は読むことができます。例外は HEIC と WebP の写真だけです。デスクトップアプリで表示できないため、Android で追加するときに JPEG か PNG に変換されます。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrash">保存中にコンピューターが止まったら？</summary>
+          <p data-i18n="txtSiteFaqCrash">保存されたものは何も失われません。保存は始める前に手順がひとつずつ書き留められるので、次の起動時に完了させるか元に戻します：前のバージョンか後のバージョンのどちらかになり、半分だけになることはありません。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqMove">別のコンピューターやスマートフォンに移るには？</summary>
+          <p data-i18n="txtSiteFaqMove">鍵ファイルと、暗号化されたエクスポートを持っていってください。もう一方のデバイスで鍵ファイルを追加し、パスワードでロックを解除して、エクスポートを復元します。別のコンピューターでは、ワークスペースのフォルダーのコピーを開くこともできます。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrypten">Crypten でワークスペースを開けますか？</summary>
+          <p data-i18n="txtSiteFaqCrypten">はい。鍵ファイル、暗号化ファイル、そのハッシュファイルは Crypten 自身の形式です。万一このアプリが開けなくなっても、<a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a> がワークスペースや暗号化されたエクスポートを復号できます。ノートは JSON として、画像と添付ファイルは元のまま取り出せます。</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqContact">Crypten Notes から連絡が来ることはありますか？</summary>
+          <p data-i18n="txtSiteFaqContact">あなたが連絡をくださったときの返信だけで、それも <a href="mailto:obi.tirips@gmail.com" data-i18n-part="email">obi.tirips@gmail.com</a> からだけです。Crypten Notes の誰も、あなたのパスワード、鍵、データを求めることは決してありません：それを求めるメッセージは私たちからのものではありません。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Contact ============================================================================================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow tone-brand" data-i18n="lblSiteContactEyebrow"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>お問い合わせ</p>
+        <h2 id="contact-title" data-i18n="ttlSiteContact"><span class="accent">お問い合わせ</span></h2>
+        <p class="section-lead" data-i18n="txtSiteContact">バグ、アイデア、違う動きをしてほしいこと、返金してほしい寄付: 何について書くかを選ぶと、そのメールテンプレートが横に表示されます。ご自身のメールソフトで新しいメッセージにコピーするための例です。</p>
+      </header>
+      <div class="contact-grid" data-tabs="mail">
+        <div class="card tone-brand">
+          <p class="muted" data-i18n="lblSiteOnlyAddress">私たちの唯一のアドレス</p>
+          <p class="contact-address"><a id="contact-address" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a></p>
+          <div class="contact-actions">
+            <button class="button button-primary copy" type="button" data-copy="#contact-address" data-copied="アドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">アドレスをコピー</span></button>
+          </div>
+          <div class="topic-picker">
+            <p class="topics-lead" data-i18n="txtSiteTopics">何について書きますか？ 選ぶと、そのメールテンプレートが表示されます。</p>
+            <!-- Each template is the desktop app's own mail form (core-desktop Contact.Topic; WebsiteTest compares them). -->
+            <div class="topics" role="tablist" aria-label="メールテンプレート" data-i18n-attr="aria-label=altSiteTemplates">
+              <button class="topic tone-red" type="button" role="tab" id="topic-bug" aria-controls="template-bug" aria-selected="true" data-i18n="lblContactBug"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>バグを報告する</button>
+              <button class="topic tone-gold" type="button" role="tab" id="topic-feature" aria-controls="template-feature" aria-selected="false" tabindex="-1" data-i18n="lblContactFeature"><svg class="glyph" aria-hidden="true"><use href="#g-plus"/></svg>機能をリクエストする</button>
+              <button class="topic tone-blue" type="button" role="tab" id="topic-change" aria-controls="template-change" aria-selected="false" tabindex="-1" data-i18n="lblContactChange"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg>変更をリクエストする</button>
+              <button class="topic tone-green" type="button" role="tab" id="topic-donation" aria-controls="template-donation" aria-selected="false" tabindex="-1" data-i18n="lblContactDonation"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>寄付の変更依頼</button>
+            </div>
+          </div>
+        </div>
+        <div class="templates">
+          <article class="card mail-template tabpanel tone-red" role="tabpanel" id="template-bug" aria-labelledby="topic-bug" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>メールテンプレート — コピー用の例</p>
+            <h3 data-i18n="lblContactBug">バグを報告する</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">このページからは何も送信されません。アドレス、件名、本文をご自身のメールソフトの新しいメールにコピーし、質問に答えてから送信してください。</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">宛先</dt><dd><code id="template-bug-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-to" data-copied="アドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">件名</dt><dd><code id="template-bug-subject" data-i18n="lblContactSubjectBug">Crypten Notes: バグ報告</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-subject" data-copied="件名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">本文</dt><dd><pre id="template-bug-body"><span data-i18n="txtContactFormBug">何が起きましたか:
+
+
+本来どうなると思っていましたか:
+
+
+もう一度起こすための手順:
+1.</span>
+
+--
+<span data-i18n="txtSiteContactVersion">お使いの Crypten Notes のバージョンとシステム（バージョンは「情報」に表示されます）：</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-bug-body" data-copied="本文をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">本文をコピー</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-gold" role="tabpanel" id="template-feature" aria-labelledby="topic-feature" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>メールテンプレート — コピー用の例</p>
+            <h3 data-i18n="lblContactFeature">機能をリクエストする</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">このページからは何も送信されません。アドレス、件名、本文をご自身のメールソフトの新しいメールにコピーし、質問に答えてから送信してください。</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">宛先</dt><dd><code id="template-feature-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-to" data-copied="アドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">件名</dt><dd><code id="template-feature-subject" data-i18n="lblContactSubjectFeature">Crypten Notes: 機能のリクエスト</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-subject" data-copied="件名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">本文</dt><dd><pre id="template-feature-body"><span data-i18n="txtContactFormFeature">ほしい機能:
+
+
+それで何ができるようになりますか:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">お使いの Crypten Notes のバージョンとシステム（バージョンは「情報」に表示されます）：</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-feature-body" data-copied="本文をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">本文をコピー</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-blue" role="tabpanel" id="template-change" aria-labelledby="topic-change" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>メールテンプレート — コピー用の例</p>
+            <h3 data-i18n="lblContactChange">変更をリクエストする</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">このページからは何も送信されません。アドレス、件名、本文をご自身のメールソフトの新しいメールにコピーし、質問に答えてから送信してください。</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">宛先</dt><dd><code id="template-change-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-change-to" data-copied="アドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">件名</dt><dd><code id="template-change-subject" data-i18n="lblContactSubjectChange">Crypten Notes: 変更のリクエスト</code><button class="button button-ghost copy" type="button" data-copy="#template-change-subject" data-copied="件名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">本文</dt><dd><pre id="template-change-body"><span data-i18n="txtContactFormChange">何が違う動きをするべきですか:
+
+
+今はどう動いていて、なぜそれが問題なのですか:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">お使いの Crypten Notes のバージョンとシステム（バージョンは「情報」に表示されます）：</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-change-body" data-copied="本文をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">本文をコピー</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-green" role="tabpanel" id="template-donation" aria-labelledby="topic-donation" tabindex="0">
+            <p class="template-tag" data-i18n="lblSiteTemplateTag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>メールテンプレート — コピー用の例</p>
+            <h3 data-i18n="lblContactDonation">寄付の変更依頼</h3>
+            <p class="template-note" data-i18n="txtSiteTemplateNote">このページからは何も送信されません。アドレス、件名、本文をご自身のメールソフトの新しいメールにコピーし、質問に答えてから送信してください。</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTemplateTo">宛先</dt><dd><code id="template-donation-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-to" data-copied="アドレスをコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteTemplateSubject">件名</dt><dd><code id="template-donation-subject" data-i18n="lblContactSubjectDonation">Crypten Notes: 寄付の変更のリクエスト</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-subject" data-copied="件名をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">コピー</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteTemplateMessage">本文</dt><dd><pre id="template-donation-body"><span data-i18n="txtContactFormDonation">寄付のトランザクション ID:
+
+
+送金元のウォレットアドレス:
+
+
+暗号資産と、送ったネットワーク:
+
+
+送った日:
+
+
+何がうまくいかなかったか、そしてご希望 - 全額の返金か、差し上げるつもりのなかった部分か:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">お使いの Crypten Notes のバージョンとシステム（バージョンは「情報」に表示されます）：</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-donation-body" data-copied="本文をコピーしました。" hidden data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">本文をコピー</span></button></dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <aside class="warning contact-warning" aria-labelledby="contact-warning-title">
+        <h3 id="contact-warning-title" data-i18n="ttlSiteBeforeWrite"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg>書く前に — 返信する前に</h3>
+        <p data-i18n="txtSiteBeforeWrite">私たちがあなたのパスワード、鍵、データを求めることは決してありません。このページのアドレスにだけ書き、メッセージに返信したり、そのリンクを開いたり、送られてきたものをダウンロードしたりする前に、それが本当に誰から来たのかを必ず確認してください。</p>
+        <p class="muted" data-i18n="txtSiteMistake">間違って送った寄付については、まず <a href="#donate" data-i18n-part="rules" data-i18n="lnkSiteRules">ルール</a> をお読みください。私たちに何を送ればよいかが書いてあります。</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-grid">
+    <div>
+      <p data-i18n="txtSiteFooter"><strong data-i18n-part="name">Crypten Notes</strong> <span data-i18n-part="version" data-version>0.0.1</span>、Obi Tirips が作りました。<a href="https://obi-tirips.github.io/crypten/" rel="noopener noreferrer" data-i18n-part="crypten">Crypten</a> と <a href="https://obi-tirips.github.io/crypten-wallet-organizer/" rel="noopener noreferrer" data-i18n-part="organizer">Crypten Wallet Organizer</a> の作者でもあります。</p>
+      <p data-i18n="txtSiteFooterNothing">このページはほかのどこからも何も読み込みません：Cookie も、トラッカーも、分析も、ほかのサイトのフォントやスクリプトもありません。</p>
+    </div>
+    <ul>
+      <li><a href="privacy.html" data-i18n="lnkSitePrivacy">利用規約とプライバシーポリシー</a></li>
+      <li><a href="https://github.com/obi-tirips/crypten-notes/releases" rel="noopener noreferrer" data-i18n="lnkSiteReleases">GitHub のリリース</a></li>
+      <li><a href="#home" data-i18n="lnkSiteTop">ページの先頭へ</a></li>
+    </ul>
+  </div>
+</footer>
+
+<p class="toast" data-toast role="status" aria-live="polite" data-say-copied="コピーしました。" data-say-copied-label="コピー済み" data-say-refused="ブラウザーがページによるコピーを許可しませんでした。テキストを選択して、ご自身でコピーしてください。" data-say-example="まだ公開されていません：Crypten Notes の最初のリリースはこれからです。そのときこのリンクが使えるようになります。" data-i18n-attr="data-say-copied=msgSiteCopied;data-say-copied-label=lblSiteCopied;data-say-refused=errSiteCopyRefused;data-say-example=msgSiteExampleLink"></p>
+<script src="../js/qr.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>
