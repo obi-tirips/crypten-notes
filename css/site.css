@@ -289,7 +289,7 @@ strong { color: var(--text-strong); }
 }
 .tile .glyph { width: 34px; height: 34px; stroke-width: 1.6; }
 .tile b { font-size: 1.02rem; line-height: 1.25; }
-.tile span { color: var(--text-bright); font-size: 0.85rem; line-height: 1.35; }
+.tile > span { color: var(--text-bright); font-size: 0.85rem; line-height: 1.35; }
 
 .strip {
     display: flex;
@@ -305,7 +305,7 @@ strong { color: var(--text-strong); }
     font-size: 0.93rem;
 }
 .strip .glyph { color: var(--ok); }
-.strip span + span::before { content: "·"; margin-inline-end: 14px; color: var(--muted); }
+.strip > span + span::before { content: "·"; margin-inline-end: 14px; color: var(--muted); }
 
 /* ---- What it is: the promises ---- */
 
@@ -874,12 +874,12 @@ strong { color: var(--text-strong); }
 
 .apps-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
     min-height: 0;
     margin: 0;
     /* Room for a lifted card and its glow, which the edge of a list that scrolls would cut off. */
-    padding: 8px 24px 26px;
+    padding: 8px 20px 26px;
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-width: thin;
@@ -1027,6 +1027,14 @@ strong { color: var(--text-strong); }
         animation-delay: 0.12s;
     }
 
+    .apps-panel:popover-open .apps-grid > li:nth-child(4) {
+        animation-delay: 0.18s;
+    }
+
+    .apps-panel:popover-open .apps-grid > li:nth-child(5) {
+        animation-delay: 0.24s;
+    }
+
     @keyframes app-rise {
         from {
             opacity: 0;
@@ -1051,7 +1059,28 @@ strong { color: var(--text-strong); }
     }
 }
 
-/* Two cards beside each other would leave the third alone: one under the other, as wide as the window. */
+/* Five cards beside each other want a wide window. Below that three and two, the two in the middle of their row, so that no card stands
+   alone in one; and in a narrow window one under the other. */
+@media (820px < width < 1220px) {
+    .apps-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 18px;
+        padding-inline: 24px;
+    }
+
+    .apps-grid > li {
+        grid-column: span 2;
+    }
+
+    .apps-grid > li:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .app-banner {
+        aspect-ratio: 960 / 380;
+    }
+}
+
 @media (max-width: 820px) {
     .apps-grid {
         grid-template-columns: minmax(0, 1fr);
@@ -1129,10 +1158,12 @@ strong { color: var(--text-strong); }
 /* The translated user agreements' first line (docs/LANGUAGES.md): the English text prevails. */
 .agreement-translated { margin: 0 0 18px; }
 
-/* ---- Where a line may end: Japanese between its phrases (a browser that knows them), Korean between its words ---- */
+/* ---- Where a line may end: Japanese between its phrases (a browser that knows them), Korean and Thai between their words ---- */
+/* A browser asks a dictionary where a Thai word ends, and ends a line inside one it does not know. The Thai pages mark those as "whole". */
 
 :root:lang(ja) { word-break: auto-phrase; line-break: strict; }
 :root:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+.whole { white-space: nowrap; }
 
 /* ==== Joined scripts (docs/LANGUAGES.md, "The website"): Arabic, Lebanese and Urdu ================================ */
 /* Their letters join. Space between letters pulls them apart, and the monospace fonts hold none of their joined forms

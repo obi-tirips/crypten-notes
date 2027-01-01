@@ -16,6 +16,28 @@
     const $ = (selector, scope = document) => scope.querySelector(selector);
     const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
 
+    /* ---- Thai's words kept whole, in what the script says too ---- */
+
+    /* The page marks each word a browser would end a line inside of (".whole" in the stylesheet). What the script says comes from
+       attributes, which hold no element, so it marks the same words itself. No other language's page has any. */
+    const wholeWords = [...new Set($$(".whole").map((word) => word.textContent))].sort((a, b) => b.length - a.length);
+    const wholeWord = wholeWords.length ? new RegExp(`(${wholeWords.join("|")})`) : null;
+
+    function held(text) {
+        if (!wholeWord) {
+            return [text];
+        }
+        return text.split(wholeWord).map((part, index) => {
+            if (index % 2 === 0) {
+                return part;
+            }
+            const word = document.createElement("span");
+            word.className = "whole";
+            word.textContent = part;
+            return word;
+        });
+    }
+
     /* ---- A short message at the foot of the window, read out by screen readers ---- */
 
     const toast = $("[data-toast]");
@@ -32,7 +54,7 @@
         if (!toast) {
             return;
         }
-        toast.textContent = message;
+        toast.replaceChildren(...held(message));
         toast.classList.add("is-shown");
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => toast.classList.remove("is-shown"), 3200);
@@ -381,7 +403,7 @@
     $$("[data-copy]").forEach((button) => {
         button.hidden = false;
         const label = $("span", button);
-        const text = label ? label.textContent : "";
+        const said = label ? [...label.childNodes] : [];
         let restore = 0;
         button.addEventListener("click", async () => {
             const source = $(button.dataset.copy);
@@ -395,13 +417,13 @@
                 say(button.dataset.copied || words.copied);
                 button.classList.add("is-done");
                 if (label) {
-                    label.textContent = words.copiedLabel;
+                    label.replaceChildren(...held(words.copiedLabel));
                 }
                 clearTimeout(restore);
                 restore = setTimeout(() => {
                     button.classList.remove("is-done");
                     if (label) {
-                        label.textContent = text;
+                        label.replaceChildren(...said);
                     }
                 }, 1800);
             } else {
